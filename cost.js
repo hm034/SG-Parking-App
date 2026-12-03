@@ -6,10 +6,10 @@ export const CENTRAL = new Set(['ACB','BBB','BRB1','CY','DUXM','HLM','KAB','KAM'
 
 const mins = d => d.getHours() * 60 + d.getMinutes();
 
-// cp: {no, free} ; start: Date ; minutes: number. Returns dollars (2dp).
+// cp: {no, free, central?} ; start: Date ; minutes: number. Returns dollars (2dp).
 export function estCost(cp, start, minutes) {
   if (minutes <= 15) return 0;
-  const central = CENTRAL.has(cp.no);
+  const central = cp.central ?? CENTRAL.has(cp.no);
   const freeFrom = cp.free.includes('1PM') ? 13 * 60 : cp.free.includes('7AM') ? 7 * 60 : null;
   const capDay = central ? 20 : 12;
   let total = 0, block = 0, blockKey = null, blockCap = 0;

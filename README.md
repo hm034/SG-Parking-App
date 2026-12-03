@@ -5,6 +5,8 @@ Phone web app: pick a destination (or your location) in Singapore, see nearby HD
 - Live lots: data.gov.sg `transport/carpark-availability` (no key).
 - Carpark list: data.gov.sg HDB Carpark Information, converted from SVY21 by `tools/build_carparks.py` into `carparks.json`.
 - Costs: `cost.js`, estimates from HDB's published car rates; `node cost.test.mjs` checks them.
+- Mall, hotel, office and attraction rates (no live lots): LTA OneMotoring "Parking Rates" pages (updated April 2026; saved in `tools/onemotoring_rates.json`), located with OpenStreetMap (`tools/geo_cache.json`), built by `tools/build_others.py` into `others.json`. `rates.js` turns the rate text into a rough cost; `node rates.test.mjs` checks it.
+- URA carparks (no live lots): data.gov.sg URA parking places, same build script.
 - Place search: OpenStreetMap Nominatim.
 
-Static files only; served by GitHub Pages. On iPhone, open in Safari, Share, Add to Home Screen.
+Static files only; served by GitHub Pages (Settings > Pages > Deploy from branch `main`, folder `/`). On iPhone, open in Safari, Share, Add to Home Screen.

@@ -1,0 +1,3394 @@
+[
+{
+"carpark": "22 Bideford Road",
+"category": "Orchard area",
+"wk1": "7.00am-4.59pm: $2.20 per hr.",
+"wk2": "5.00pm-6.59am: $4.50 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "313@Somerset",
+"category": "Orchard area",
+"wk1": "Monday to Thursday 7.00am-7.00am: $3.05 for 1st hr; $1.31 for sub. 30min",
+"wk2": "-",
+"sat": "Friday to Sunday and Public Holiday 7.00am-7.00am: $3.27.00 for 1st hr; $1.64 for sub. 30min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "51 Cuppage Road (Formerly Starhub Centre)",
+"category": "Orchard area",
+"wk1": "7.00am-7.00am: $2.80 for 1st hr; $1.20 for sub. 30min or part thereof",
+"wk2": "7.00am-7.00am: $2.80 for 1st hr; $1.20 for sub. 30min or part thereof",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Angullia Park Off-Street",
+"category": "Orchard area",
+"wk1": "7.00am-11.00am: $1.30 per 30min (Per min Charging); 11.00am-5.00pm: $1.50 per 30min (Per min Charging)",
+"wk2": "5.00pm-10.30pm: $0.80 per 30min (Per min Charging); 10.30pm-7.00am the following day: capped at $5.60",
+"sat": "Same as Weekdays",
+"sun": "7.00am to 11.00am : $0.70 per 30min; 11.00am to 10.30pm: $0.80 per 30min (Per min Charging); 10.30pm-7.00am the following day: capped at $5.60"
+},
+{
+"carpark": "Cathay Cineleisure Orchard",
+"category": "Orchard area",
+"wk1": "7.00am-4.59pm: $2.40 for 1st hr; $1.40 for sub. 30min",
+"wk2": "5.00pm-6.59am: $0.04/min",
+"sat": "7.00am-10.59am: $4.80 per entry; 11.00am-7.00.59pm: $2.50 per hr; 8pm-6.59am: $0.05/min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Claymore Connect",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $3.50 for 1st hr or part thereof; $1.50 for sub. 30min",
+"wk2": "Aft 6.00pm: $5.50 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.50 per entry"
+},
+{
+"carpark": "Concorde Hotel",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $2.14 for 1st hr; $1.39 for sub. 30min",
+"wk2": "After 6.00pm: $3.75 per entry",
+"sat": "Same as weekdays",
+"sun": "$3.75 per entry"
+},
+{
+"carpark": "Delfi Orchard",
+"category": "Orchard area",
+"wk1": "8.00am-6.00pm: $3.64 for 1st hr; $2.35 for next sub. 30min",
+"wk2": "6.00pm-11.00pm: $5.35 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.35 every 4 hrs"
+},
+{
+"carpark": "Elizabeth Hotel",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $4.00 for 1st hr; $2.00 for sub. 30min",
+"wk2": "After 6.00pm: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.00 per entry"
+},
+{
+"carpark": "Far East Plaza",
+"category": "Orchard area",
+"wk1": "8.00am-5.00pm: $2.00 for 1st hr; $1.50 for sub. 30min",
+"wk2": "Aft 5.00pm: $3.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Far East Shopping Centre",
+"category": "Orchard area",
+"wk1": "$3.00 for 1st hr; $1.50 for sub. 30min or part thereof.",
+"wk2": "6.00pm-12.00am: $3.50 per entry; 12.00am-8.00am: $5.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Forum The Shopping Mall",
+"category": "Orchard area",
+"wk1": "6.00am-5.00pm: $2.60 for 1st hr; $1.30 for sub. 30min or part thereof.",
+"wk2": "Aft 5.00pm: $3.50 per entry",
+"sat": "6.00am-5.00pm: $2.80 for 1st hr; $1.50 for sub. 30min or part thereof; Aft 5.00pm: $3.50 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Four Seasons Hotel",
+"category": "Orchard area",
+"wk1": "6.00am-6.00pm: $6.00 for 1st hr; $3.00 for sub. 30min",
+"wk2": "After 6.00pm: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Goodwood Park Hotel",
+"category": "Orchard area",
+"wk1": "8.00am-6.59pm: $5.05 for 1st hr; $2.53 for sub. 30min",
+"wk2": "6.00pm-8.00am: $6.06 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am: $6.06 per entry"
+},
+{
+"carpark": "Grand Hyatt Singapore",
+"category": "Orchard area",
+"wk1": "4.00am-5.59pm: $4.00 for 1st hr; $2.00 for next sub. 30min",
+"wk2": "6.00pm-3.59am: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Hilton Singapore Orchard",
+"category": "Orchard area",
+"wk1": "6.01am-5.59pm: $3.80 for 1st hr; $2.50 for sub. 30 min",
+"wk2": "6.00pm-6.00am next day: $7.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holiday Inn Express Singapore",
+"category": "Orchard area",
+"wk1": "7.00am-7.00am: $3.00 per 30min",
+"wk2": "7.00am-7.00am: $3.00 per 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holiday Inn Singapore Orchard City Centre",
+"category": "Orchard area",
+"wk1": "12.00am-2.59pm: $4.00 per hr; 3.00pm-11.59pm: $1.80 per hr. Capped at $13.90/day",
+"wk2": "3.00pm-11.59pm: $1.80 per hr. Capped at $13.90/day",
+"sat": "12.00am-2.59pm: $4.00 per hr; 3.00pm-11.59pm: $1.80 per hr. Capped at $5.90/day",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "International Building",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $3.00 for 1st hr; $1.50 for sub. 30min or part thereof",
+"wk2": "6.00pm-7.00am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "ION Orchard",
+"category": "Orchard area",
+"wk1": "Monday to Thursday 8.00am-4.59pm: $2.73 for 1st hr; $1.31 for sub. 30min or part thereof",
+"wk2": "Monday to Thursday 5.00pm-11.59pm: $3.05 per entry; 12.00am-7.59am $1.09 per hr or part thereof",
+"sat": "Friday to Sunday and Public Holiday 8.00am-5.59pm: $2.62 for 1st hr; $1.91 for sub. 30min or part thereof; 6pm-11.59pm: $3.82 per entry; 12.00am-7.59am $1.09 per hour or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "LANDMARK Orchard",
+"category": "Orchard area",
+"wk1": "6.00am-5.30pm: $3.27 for 1st hr; $1.64 for sub. 30min.",
+"wk2": "5.30pm-6.00am: $4.91 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Liat Towers",
+"category": "Orchard area",
+"wk1": "6.00am-10.00pm: $3.00 for 1st hr; $1.50 sub. 30min",
+"wk2": "10.00pm-6.00am(next morning): $4.00 per entry",
+"sat": "6.00am-10.00pm: $2.80 for 1st hr; $1.40 sub. 30min; 10.00pm-6.00am(next morning): $4.00 per entry",
+"sun": "6.00am-10.00pm: $2.20 for 1st hr; $1.10 sub. 30min; 10.00pm-6.00am(next morning): $4.00 per entry"
+},
+{
+"carpark": "Lucky Plaza",
+"category": "Orchard area",
+"wk1": "7.00am-4.59pm: $2.20 for 1st hr; $1.74 sub. 30min",
+"wk2": "Aft 5.00pm: $3.94/entry",
+"sat": "Same as weekdays",
+"sun": "Sunday 7.00am-9.59pm: $2.20 for 1st hr; $1.74 sub. 30min; 10.00pm-6.59am: $3.94/entry. PH: $4.44/entry (Does not apply if PH falls on Sunday)"
+},
+{
+"carpark": "Mandarin Gallery",
+"category": "Orchard area",
+"wk1": "6.00am-6.00pm: $3.80 for 1st hr; $2.50 for sub. 30min",
+"wk2": "$7.00/entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Mount Elizabeth Hospital",
+"category": "Orchard area",
+"wk1": "6.30am-6.30pm: $3.20 per \u00bd hr.",
+"wk2": "6.30pm-6.30am (next morning): $6.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Ngee Ann City",
+"category": "Orchard area",
+"wk1": "12.01am-12.00pm & 2.01pm-5.00pm: $1.20 every 30min or part thereof; 12.01pm-2.00pm: $1.70 every 30min or part thereof",
+"wk2": "5.01pm-7.00pm: $1.70 every 30min or part thereof; Aft 7.00pm: $4.00/entry",
+"sat": "12.01am-12.00pm & 2.01pm-5.00pm: $2.40 for 1st hr; $1.50 every sub. 30min or part thereof; 12.01pm-2.00pm & 5.01pm-7.00pm: $3.40 for 1st hr; $2 every sub. 30min or part thereof; Aft 7pm: $4 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Orchard Building",
+"category": "Orchard area",
+"wk1": "6.30am-10.00pm: $2.80 per 1st hr; $1.40 for sub. 30min",
+"wk2": "10.00pm to 6.00am the following day: $3.60 per entry",
+"sat": "6.30am-10.00pm: $2.40 per 1st hr; $1.20 for sub. 30min; 10.00pm to 6.00am the following day: $3.60 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Orchard Central",
+"category": "Orchard area",
+"wk1": "12.00am-5.59pm: $2.73 for 1st hr; $0.68 for sub. 15 minutes",
+"wk2": "6pm-11.59pm: $4.09/entry",
+"sat": "12.00am-5.59pm: $2.94 for 1st hr; $0.74 for sub. 15 minutes; 6pm-11.59pm: $4.41/entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Orchard Grand Court",
+"category": "Orchard area",
+"wk1": "7.00am-5.59pm:$3.00 for 1st hr; $1.50 for next sub. 30min",
+"wk2": "6.00pm-6.59am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am the following day: $4.00 per entry"
+},
+{
+"carpark": "Orchard Hotel Singapore",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $3.50 for 1st hr; $1.50 for sub. 30min",
+"wk2": "After 6.00pm: $5.50 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.50 per entry"
+},
+{
+"carpark": "Orchard Plaza",
+"category": "Orchard area",
+"wk1": "Daily: $1.67 per 30min",
+"wk2": "Daily: $1.67 per 30min",
+"sat": "Daily: $1.67 per 30min",
+"sun": "Daily: $1.67 per 30min"
+},
+{
+"carpark": "Orchard Rendezvous Hotel (Formerly known as Orchard Parade Hotel)",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $5.00 for 1st hr; $1.50 for sub. 30min",
+"wk2": "6.00pm to 7.00am the following day: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Orchard Towers",
+"category": "Orchard area",
+"wk1": "$4.00 for 1st hr; $2.00 for sub. 30min (Max Cap $16.00)",
+"wk2": "-",
+"sat": "Same as weekday.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "orchardgateway",
+"category": "Orchard area",
+"wk1": "12.00am-5.59pm: $2.40 for 1st 1hr or part thereof; $1.53 for sub. 30min or part thereof",
+"wk2": "6.00pm-11.59pm: $2.51 for 1st 1hr or part thereof; $1.64 for sub. 30min or part thereof",
+"sat": "$2.51 for 1st 1hr or part thereof; $1.64 for sub. 30min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Pacific Plaza",
+"category": "Orchard area",
+"wk1": "12.00am-5.59pm: $3.05 for 1st hr; $0.76 for sub. 15 minutes",
+"wk2": "6.00pm-11.59pm: $4.58/entry",
+"sat": "12.00am-5.59pm: $3.05 for 1st hr; $0.76 for sub. 15 minutes; 6.00pm-11.59pm: $4.58/entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Palais Renaissance",
+"category": "Orchard area",
+"wk1": "7.00am-5.00pm: $3.85 for 1st hr or part thereof; $1.95 for sub. 30min or part thereof",
+"wk2": "5.00pm-1am: $4.60/entry; 1.00am - 7.00am: $1.80/hr or part thereof",
+"sat": "Same as weekdays",
+"sun": "7am-1am: $4.60/4hr; 1am-7am: $1.80/hr or part thereof"
+},
+{
+"carpark": "Pan Pacific Orchard",
+"category": "Orchard area",
+"wk1": "$6.00 for 1st hr; $3.00 for sub. 30min",
+"wk2": "$6.00 for 1st hr; $3.00 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Pan Pacific Serviced Suites Orchard",
+"category": "Orchard area",
+"wk1": "8.00am-8.00am: $4.28 per hr; $2.14 per sub. 30min",
+"wk2": "-",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Paragon Shopping Centre",
+"category": "Orchard area",
+"wk1": "3.00am-4.59pm: $3.00 for 1st hr; $1.60 for sub. 30min; Peak Hr Surcharge of $2.10 from 11am-3pm.",
+"wk2": "5.00pm-2.59am: $4.60 per entry",
+"sat": "Same as weekdays",
+"sun": "3am-4.59pm: $3.00 for 1st hr; $1.60 for sub. 30min. 5.00pm-2.59am: $4.60 per entry"
+},
+{
+"carpark": "Penang Road Off-Street",
+"category": "Orchard area",
+"wk1": "7.00am-5.00pm $1.20 per 30min (Per min Charging)",
+"wk2": "5.00pm-7.00am $0.70 per 30min (Per min Charging); Parking charges capped at $5.60 from 10.30pm-7.00am the following day",
+"sat": "Same as Weekdays",
+"sun": "7.00am-7.00am: $0.70 per 30min (Per min Charging; Parking charges capped at $5.60 from 10.30pm to 7.00am the following day"
+},
+{
+"carpark": "Plaza Singapura",
+"category": "Orchard area",
+"wk1": "12.00am-5.59pm: $1.95 for 1st hr; $0.55 for sub. 15min",
+"wk2": "6.00pm\u201311.59pm: $3.25 per entry",
+"sat": "12.00am-2.59am: $0.55/15 min; 3am-5.59pm: $3.25 for 1st 2hr; $0.55 for every sub. 15min. 6.00pm\u201311.59pm: $3.25 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Pullman Singapore Orchard",
+"category": "Orchard area",
+"wk1": "6.00am-5.59pm: $2.50 for 1st hr; $1.60 per 30min.",
+"wk2": "6.00pm-10.59pm:$2.80 for 1st hr; $1.90 per 30min; 11.00pm-5.59am: $5.00 per entry.",
+"sat": "6.00am-10.59pm:$2.80 for 1st hr; $1.90 per 30min; 11.00pm-5.59am: $5.00 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Regent Hotel",
+"category": "Orchard area",
+"wk1": "Basement Parking: 7.00am-6.00pm: $5.00 for 1st hr; $2.50 for sub. 30min Cuscaden Parking: 7.00am-6.00pm: $7.00 for 1st hr; $3.50 for sub. 30min",
+"wk2": "Basement Parking: 6.00pm to 6.59am: $6.00 per entry Cuscaden Parking: 6.00pm to 6.59am:$7.00 for 1st hr; $3.50 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "RELC International Hotel",
+"category": "Orchard area",
+"wk1": "7.00am-4.59pm: $4.08 for 1st hr; $3.06 sub. hr.",
+"wk2": "5.00pm-6.59am: $4.59 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am next day: $4.59 per entry"
+},
+{
+"carpark": "Royal Plaza On Scotts",
+"category": "Orchard area",
+"wk1": "8.00am-6.00pm: $4.80 for 1st hr; $1.80 for sub. 30min",
+"wk2": "Aft 6.00pm: $5.80/entry",
+"sat": "Same as weekdays",
+"sun": "$5.80/entry"
+},
+{
+"carpark": "Scape",
+"category": "Orchard area",
+"wk1": "6.00am-6.00am: $2.40 for 1st hr; $1.40 for sub. 30min",
+"wk2": "-",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Scotts Square",
+"category": "Orchard area",
+"wk1": "8.00am-5.29pm : $3.27 for 1st hr; $1.64 for sub. \u00bd hr or part thereof.",
+"wk2": "5.30pm-7.59am: $4.91 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Shangri-la Hotel",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $6.00 for 1st hr; $2.00 for sub. 30min",
+"wk2": "6.00pm-7.00am next day: $8.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Shaw Centre",
+"category": "Orchard area",
+"wk1": "3.01am-6.00pm: $2.00 for 1st hr; $1.50 for sub. 30min",
+"wk2": "6.01pm-3.01am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Shaw House",
+"category": "Orchard area",
+"wk1": "3.01am-6.00pm: $2.00 for 1st hr; $1.50 for sub. 30min",
+"wk2": "6.01pm-3.01am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sheraton Towers Singapore",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $4.00 for 1st hr; $2.00 for next sub. 30min",
+"wk2": "After 6.00pm: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "$6.00 per entry"
+},
+{
+"carpark": "Singapore Marriott Tang Plaza Hotel",
+"category": "Orchard area",
+"wk1": "6.00am-6.00pm: $3.00 for 1st hr; $0.05 per min",
+"wk2": "6.00pm-6.00am the following day: $3.00 for 1st hr; $0.05 per min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Shopping Centre",
+"category": "Orchard area",
+"wk1": "8.00am-8.00pm: $2.80 for 1st hr; $1.40 for sub. 30min",
+"wk2": "After 8.00pm: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Tang Plaza",
+"category": "Orchard area",
+"wk1": "6am-6.00pm: $3.00 for 1st hr; $0.05/min up to a maximum charge of $18.00",
+"wk2": "Aft 6.00pm: $6 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Tanglin Mall",
+"category": "Orchard area",
+"wk1": "6.01am-5.00pm: $2.44 for 1st hr; $1.22 for sub. 30min",
+"wk2": "Aft 5.01pm: $2.44 for 1st hr; $1.22 for sub. 30min (max cap. of $3.56 per entry)",
+"sat": "6.01am-1.00pm: $2.44 for 1st hr; $1.22 for sub. 30min; 1.01pm-6.00am: $2.44 for 1st hr; $1.22 for sub. 30min (max cap. of $3.56 per entry)",
+"sun": "Whole day: $2.44 for 1st hr; $1.22 for sub. 30min (max cap. of $3.56 per entry)"
+},
+{
+"carpark": "Tanglin Shopping Centre",
+"category": "Orchard area",
+"wk1": "8.00am-5.59pm: $3.50 for 1st hr; $1.75 for next sub.sequent 30min",
+"wk2": "After 6.00pm: $3.60 per entry",
+"sat": "Same as weekdays",
+"sun": "$3.60 per entry"
+},
+{
+"carpark": "The Atrium @ Orchard",
+"category": "Orchard area",
+"wk1": "12.00am-5.59pm: $1.95 for 1st hr; $0.55 for sub. 15min",
+"wk2": "6.00pm-11.59pm: $3.25 per entry",
+"sat": "12.00am-2.59am: $0.55 per 15min; 3.00am-5.59pm: $3.25 for 1st 2hrs; $0.55 for sub. 15min; 6.00pm-11.59pm: $3.25 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Cathay",
+"category": "Orchard area",
+"wk1": "8.00am-5:59am: $1.80 every 60 min or part thereof.",
+"wk2": "6.00pm-7.59am: $2.95 per entry",
+"sat": "8.00am-5.59pm: $1.60 every 60 min or part thereof ; 6pm-7.59am: $3.10 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Centrepoint",
+"category": "Orchard area",
+"wk1": "6.00am-5.59am: $2.80 for 1st hr; $1.20 for sub. 30min or part thereof.",
+"wk2": "-",
+"sat": "6.00am-5.59apm: $3 for 1st hr or part thereof; $1.20 for sub. 30min or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Heeren",
+"category": "Orchard area",
+"wk1": "3.00am-4.59pm: $4.00 for 1st hour and $2.00 for sub. 30 min or part thereof",
+"wk2": "3.00am-4.59pm: $4.50 per entry",
+"sat": "$6.00 for 1st two hours and $2.00 for sub. 30min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "TripleOne Somerset",
+"category": "Orchard area",
+"wk1": "12.00am-6.59am: $0.55 per 15min; 7.00am-5.59am: $1.64 per 30min",
+"wk2": "6.00pm-11.59am: $2.51 per entry",
+"sat": "7.00am-5.59pm: $2.18 for 1st hr; $0.55 sub. 15 min. 6.00pm-11.59am: $2.51 per entry; 12.00am-6.59am:$0.55 sub. 15 min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Visioncrest Commercial",
+"category": "Orchard area",
+"wk1": "12.00am-6.59am: $3.24 per entry; 7.00am-5.59pm: $2.70 for 1st hr, $1.35 for sub. 30min",
+"wk2": "6.00pm-11.59pm: $3.24 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-11.59pm: $3.24 per entry; 12.00am-6.59am the following day: $3.24 per entry"
+},
+{
+"carpark": "Winsland House",
+"category": "Orchard area",
+"wk1": "7.00am-7pm: $2.80 for 1st hr; $1.50 for sub. 30min",
+"wk2": "7pm-11pm: $4.00 per entry; 11pm-7.00am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7am-11pm: $5.00 per entry; 11pm-7am: $4.00 per entry"
+},
+{
+"carpark": "Wisma Atria",
+"category": "Orchard area",
+"wk1": "12.00am-5.00pm: $2.60 for 1st hr; $1.70 for sub. 30min (Lunch hr surcharge of additional $1.10 between 12pm-2pm daily)",
+"wk2": "After 5.00pm: $5.00 per entry",
+"sat": "12am-5.00pm: $2.70 for 1st hr; $1.70 for sub. 30min (Lunch hr surcharge of additional $1.10 between 12pm-2pm daily); After 5.00pm: $5.00 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "York Hotel",
+"category": "Orchard area",
+"wk1": "8.00am-7.59pm: $3.37 for 1st hr; $1.70 for sub. 30min",
+"wk2": "8.00pm-7.59am (next day): $4.49 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am (next day): $4.49 per entry"
+},
+{
+"carpark": "Yotel Singapore (shared carpark with International Building)",
+"category": "Orchard area",
+"wk1": "7.00am-6.00pm: $3.00 for 1st hr or part thereof.; $1.50 for sub. 30min or part thereof.",
+"wk2": "6.00pm-7.00am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "745 Lor. 5 Toa Payoh",
+"category": "Central, North & North East",
+"wk1": "7.30am-7.30am the following day: $1.42 for 1st hr, $0.71 sub 30 min",
+"wk2": "7.30am-7.30am the following day: $1.42 for 1st hr, $0.71 sub 30 min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Ang Mo Kio Hub",
+"category": "Central, North & North East",
+"wk1": "$1.70 for 1st hr or part thereof. $0.85 for sub \u00bd hr or part thereof.",
+"wk2": "$1.70 for 1st hr or part thereof. $0.85 for sub \u00bd hr or part thereof.",
+"sat": "$1.80 for 1st hr or part thereof. $0.95 for sub \u00bd hr or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Balestier Plaza",
+"category": "Central, North & North East",
+"wk1": "7.00am-7.00am the following day: $1.64 per hr",
+"wk2": "7.00am-7.00am the following day: $1.64 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Balestier Point",
+"category": "Central, North & North East",
+"wk1": "6.00am-9.00pm:$0.70 per 30min or part thereof.",
+"wk2": "9.00pm-6.00am: $7.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Bras Basah Complex",
+"category": "Central, North & North East",
+"wk1": "7.00am-10.00am: $1.20 per \u00bd hr. 10.00am-10.30pm: $1.40 per \u00bd hr.",
+"wk2": "10.00am-10.30pm: $1.40 per \u00bd hr. 10.30pm-7.00am: $0.60 per \u00bd hr.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Burghley Lifestyle Hub",
+"category": "Central, North & North East",
+"wk1": "7.00am-7.00am the following day: $0.02 per min",
+"wk2": "7.00am-7.00am the following day: $0.02 per min capped at $2.14",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Causeway Point",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59am: $1.40 for 1st hr; $0.80 for sub. 30min or part thereof.",
+"wk2": "6.00am-5.59am: $1.40 for 1st hr; $0.80 for sub. 30min or part thereof.",
+"sat": "6am-5.59am: $1.50 for 1st hr; $0.80 for sub. 30min or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "City Square Mall",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $2.18 for 1st hr or part thereof, $1.09 for every sub 30min or part thereof.",
+"wk2": "6pm-5.59am: $3.27 per entry.",
+"sat": "6am-5.59pm: $2.18 for 1st hr or part thereof, $1.09 for every sub 30min. 6pm-5.59am: $3.82 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Compass One",
+"category": "Central, North & North East",
+"wk1": "7.00am-11.00pm: $1.50 for 1st hr; $0.80 for sub 30min period.",
+"wk2": "7.00am-11.00pm: $1.50 for 1st hr; $0.80 for sub 30min period.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Connexion",
+"category": "Central, North & North East",
+"wk1": "7.00am-5.59pm: $3.30 for 1st hr, $1.65 for sub 30 min.",
+"wk2": "6.00pm-6.59am: $4.40 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Goldhill Plaza (1 Goldhill Plaza & 51 Goldhill Plaza)",
+"category": "Central, North & North East",
+"wk1": "7.00am-5.30pm: $2.00 for 1st hr; $0.60 per sub. 15min",
+"wk2": "5.30pm-12.00am: $4.00 per entry (Additional $4.00 after midnight). 12.00am-7.00am: $4.00 per entry",
+"sat": "7.00am-5.30pm: $3.00 for 1st hr; $0.60 per sub. 15min. 5.30pm-12.00am: $4.00 per entry (Additional $4.00 after midnight); 12.00am-7.00am: $4.00 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Greenwich V",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $1.53 for 1st hr; $0.38 for sub. 15 min.",
+"wk2": "6.00pm-12.00am: $2.29 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Heartland Mall",
+"category": "Central, North & North East",
+"wk1": "7.00am-10.30pm: $1.00 per hr",
+"wk2": "After 10.30pm: $2.00 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Hougang Green Shopping Mall",
+"category": "Central, North & North East",
+"wk1": "7.00am-4.59pm: $1.30 for 1st hr; $0.70 for next sub. 30min.",
+"wk2": "5.00pm-11.59pm: $3.00 per entry; 12.00am-6.59am the following day: $5.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "7.00am-11.59pm: $3.00 per entry; 12.00am-6.59am the following day: $5.00 per entry."
+},
+{
+"carpark": "Hougang Mall",
+"category": "Central, North & North East",
+"wk1": "6.00am-6.00pm: $1.35 for 1st hr; $0.95 sub.30min or part thereof",
+"wk2": "6.00pm-6.00am: $2.25 per entry",
+"sat": "6am-6pm: $1.50 for 1st hr; $1.15 sub.30min or part thereof; 6pm-6am: $2.25 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Hougang1",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $1.64 for 1st hr; $0.41 for sub. 15 min.",
+"wk2": "6.00pm-12am: $2.45 per entry.",
+"sat": "6am-5.59pm: $1.74 for 1st hr; $0.44 for sub. 15 min. 6pm-12am: $2.62 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Junction 8",
+"category": "Central, North & North East",
+"wk1": "12.00am-5.59pm - $1.35 for 1st hr; $0.45 for sub. 15 min",
+"wk2": "6.00pm-11.59pm: $2.65 per entry",
+"sat": "12.00am-5.59pm - $2.65 for 1st 2hr; $0.45 for sub. 15 min. 6.00pm-11.59pm: $2.65 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Kranji Green",
+"category": "Central, North & North East",
+"wk1": "7.00am-7.00am: $0.60 per \u00bd hr.",
+"wk2": "7.00am-7.00am:. $0.60 per \u00bd hr.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Lentor Modern mall",
+"category": "Central, North & North East",
+"wk1": "All Day: $1.20 for 1st hr; $0.50 for sub. 30min. (Promotional Rate till 31 December 2026)",
+"wk2": "All Day: $1.20 for 1st hr; $0.50 for sub. 30min. (Promotional Rate till 31 December 2026)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Mapex Building",
+"category": "Central, North & North East",
+"wk1": "7.00am-7.00pm: $1.53 per hr",
+"wk2": "7.00pm-7.00am: $4.58 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Mustafa Centre",
+"category": "Central, North & North East",
+"wk1": "7.00am-1.30am the followng day: $1.00 per 30min",
+"wk2": "7.00am-1.30am the followng day: $1.00 per 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "NAFA",
+"category": "Central, North & North East",
+"wk1": "7.00am-4.59pm: $0.046 per min.",
+"wk2": "5.00pm-9.59pm: $0.044 per min. 10pm-6.59am: $2.62 per entry\u200b.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Nex Mall",
+"category": "Central, North & North East",
+"wk1": "$1.50 for 1st hr or part thereof; $0.75 for sub. \u00bd hr or part thereof.",
+"wk2": "$1.50 for 1st hr or part thereof; $0.75 for sub. \u00bd hr or part thereof.",
+"sat": "$1.60 for 1st hr or part thereof;; $0.80 for sub. \u00bd hr or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Northpoint City",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59am: $1.40 for 1st hr; $0.80 for sub. 30min.",
+"wk2": "6.00am-5.59am: $1.50 for 1st hr; $0.80 for sub. 30min.",
+"sat": "6am-5.59am: $1.50 for 1st hr; $0.80 for sub. 30min.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Oasia Hotel Novena",
+"category": "Central, North & North East",
+"wk1": "6.00am-6.00pm: $2.50 for 1st hr, $1.20 for sub 30min or part thereof.",
+"wk2": "6.00pm-6.00am the following day: $2.50 per entry",
+"sat": "Same as weekdays",
+"sun": "6am to 6am the following day :$3.00/entry"
+},
+{
+"carpark": "PARKROYAL On Kitchener Road",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $2.00 for 1st hr; $0.80 for sub 30min and part thereof.",
+"wk2": "6.00pm-5.59am: $3.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "6.00am-5.59pm (next day): $3.50 per entry"
+},
+{
+"carpark": "Parliament House",
+"category": "Central, North & North East",
+"wk1": "8.00am-6.00pm: $1.42 per 30 min",
+"wk2": "6.01pm-7.59am the following day: $3.60 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am the following day:: $3.60 per entry"
+},
+{
+"carpark": "Prosper Industrial Building",
+"category": "Central, North & North East",
+"wk1": "8.00am-8.00am (next day): $0.87 per 30 min",
+"wk2": "8.00am-8.00am (next day): $0.87 per 30 min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Ramada by Wyndham Singapore",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $2.20 for 1st hr; $1.10 for sub 30min. (Zhongshan Mall)",
+"wk2": "6.00pm-5.59am: $3.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Rivervale Mall",
+"category": "Central, North & North East",
+"wk1": "12.00am-11.59pm: $1.28 for 1st hr, $0.64 for sub. 30 min or part thereof.",
+"wk2": "12.00am-11.59pm: $1.28 for 1st hr, $0.64 for sub. 30 min or part thereof.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sembawang Shopping Centre",
+"category": "Central, North & North East",
+"wk1": "12.00am-11.59pm: $1.53 for 1st hr; $0.87 for sub. 30 min",
+"wk2": "12.00am-11.59pm: $1.53 for 1st hr; $0.87 for sub. 30 min",
+"sat": "12.00am-11.59pm: $1.64 for 1st hr; $0.87 for sub. 30 min.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Shaw Plaza",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59pm: $1.80 per hr",
+"wk2": "6.00pm-5.59am the following day: $3.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Turf Club (STC) (Carpark will close on 1 Sep 2026)",
+"category": "Central, North & North East",
+"wk1": "9.00am-11.00pm: $3 per entry",
+"wk2": "9.00am-11.00pm: $3 per entry",
+"sat": "9.00am-11.00pm: $6 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Square 2",
+"category": "Central, North & North East",
+"wk1": "7.00am-6.00pm: $2.40 for 1st hr; $1.20 for sub. \u00bd hr or part thereof",
+"wk2": "6.00pm-7.00am: $2.73 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.00pm: $2.40 for 1st 4hrs; $1.20 for sub. \u00bd hr; 6.00pm-7.00am: $2.73 per entry"
+},
+{
+"carpark": "Sun Plaza",
+"category": "Central, North & North East",
+"wk1": "7.00am-4.59pm: $1.50 for 1st hr or part thereof; $0.80 for sub. \u00bd hr or part thereof",
+"wk2": "5.00pm-10.59pm: $2.70 per entry; 11.00pm-6.59am: $4 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Tekka Place",
+"category": "Central, North & North East",
+"wk1": "7.00am-6.00pm: $1.80 for 1st hr, sub 30min at $1.20.",
+"wk2": "6.00pm-7.00am: $3.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Thomson Plaza",
+"category": "Central, North & North East",
+"wk1": "7.00am-11.59pm: $1.40 for 1st hr, $0.70 for sub \u00bd hr.",
+"wk2": "12.00am-6.59am: $5 per entry.",
+"sat": "7.00am-11.59pm: $1.50 for 1st hr, $0.75 for sub \u00bd hr; 12.00am-6.59am: $5 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "TimMac @ Kranji",
+"category": "Central, North & North East",
+"wk1": "7.00am-7pm:. $0.60 per \u00bd hr.",
+"wk2": "7pm-7.00am:.Free parking.",
+"sat": "Same as weekdays",
+"sun": "7am-7am:$0.60 per \u00bd hr."
+},
+{
+"carpark": "Toa Payoh HDB Hub",
+"category": "Central, North & North East",
+"wk1": "7.00am-6.00pm: $0.60 per 30min",
+"wk2": "6.00pm-10.30pm:$1.50 per entry, 10.30pm-7.00am the following day: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-10.30pm:$1.50 per entry, 10.30pm-7.00am the following day:$5.00 per entry"
+},
+{
+"carpark": "United Square Shopping Mall",
+"category": "Central, North & North East",
+"wk1": "6.00am-6.00pm: $2.40 for 1st hr; $0.60 for sub. 15 min",
+"wk2": "Aft 6.00pm: $2.60 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Uptown@Farrer",
+"category": "Central, North & North East",
+"wk1": "7.00am-7.00pm: $1.97 per hr or part thereof.",
+"wk2": "7.00pm-7.00am (next day): $3.27 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Velocity @ Novena Square",
+"category": "Central, North & North East",
+"wk1": "6.00am-6.00pm: $2.40 for 1st hr or part thereof; $0.60 for sub. 15 min.",
+"wk2": "After 6.00pm: $2.60 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Waterway Point",
+"category": "Central, North & North East",
+"wk1": "6.00am-5.59am: $1.50 for 1st hr; $0.80 for sub. \u00bd hr or part thereof.",
+"wk2": "6.00am-5.59am: $1.50 for 1st hr; $0.80 for sub. \u00bd hr or part thereof.",
+"sat": "6.00am-5.59am: $1.60 for 1st hr; $0.80 for sub. \u00bd hr or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "YewTee Point",
+"category": "Central, North & North East",
+"wk1": "$1.53 for 1st hr; $0.98 for sub. \u00bd hr or part thereof.",
+"wk2": "$1.53 for 1st hr; $0.98 for sub. \u00bd hr or part thereof.",
+"sat": "$1.61 for 1st hr; $0.98 for sub. \u00bd hr or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Aperia",
+"category": "East",
+"wk1": "12.00am-6.29pm: $1.64 for 1st hr or part thereof; $1.09 for every sub. 15min or part thereof",
+"wk2": "6.30pm-9.59pm: Free Parking; 10pm-11.59pm: $2.55 per entry",
+"sat": "12.00am to 11.59pm: Free first 1 hour*; Per entry charge is $2.55 for subsequent hours; Whole day max cap: $20",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Bedok Mall",
+"category": "East",
+"wk1": "12.00am-5.59pm: $1.55 for 1st hr, $0.40 for sub. 15min",
+"wk2": "6pm-11.59pm: $2.60 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Century Square",
+"category": "East",
+"wk1": "6.00am-5.59pm: $1.35 for 1st hr; $0.70 every 30min or part thereof.",
+"wk2": "6.01pm-5.59am: $2.60 per entry",
+"sat": "6.00am-5.59pm: $1.60 for 1st hr; $0.70 every 30min or part thereof.; 6.01pm-5.59am: $2.60 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Changi Airport Hub & Spoke Car Park (Open-air car park between T2 and JetQuay)",
+"category": "East",
+"wk1": "S$0.60/15 min block (Limited parking spaces and on a first-come, first-served basis)",
+"wk2": "S$0.60/15 min block (Limited parking spaces and on a first-come, first-served basis)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Changi Airport T1/Jewel Car Park",
+"category": "East",
+"wk1": "Short-term Parking (B2M and B2): First 90 min; S$0.65/15 min block Subsequent 30 min or part thereof S$5/30 min General Parking (B3 to B5): S$0.65/15 min block",
+"wk2": "Short-term Parking (B2M and B2): First 90 min; S$0.65/15 min block Subsequent 30 min or part thereof S$5/30 min General Parking (B3 to B5): S$0.65/15 min block",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Changi Airport T2, T3, T4 Car Parks A & B",
+"category": "East",
+"wk1": "S$0.65/15 min block",
+"wk2": "S$0.65/15 min block",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Changi City Point",
+"category": "East",
+"wk1": "6.00am-6.00pm: $2.00 for 1st hr; $1.15 for sub. 30min",
+"wk2": "6.00pm-6.00am: $2.72 per entry",
+"sat": "6.00am-6.00pm: $2.00 for 1st hr; $1.15 for sub. 30min; 6.00pm-6.00am: $2.7 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Changi Village Hotel",
+"category": "East",
+"wk1": "6.00am-5.00pm: $4.00 for 1st hr; $3.00 for sub. hr",
+"wk2": "Monday - Thursday 6.00pm-5.00am: $6.50 per entry Friday 5.00pm-12.00am: $4.00 for 1st hr, $3.00 for sub. hr; 12.00am-5.00am: $6.50 per entry",
+"sat": "6.00am-6.00am next day: $4.00 for 1st hr, $3.00 for sub. hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "City Plaza",
+"category": "East",
+"wk1": "8.00am-5.00pm: $1.20 for 1st hr; $0.70 for next sub. 30min",
+"wk2": "5.00pm-8.00am the following day: $1.50 per entry",
+"sat": "Same as weekdays",
+"sun": "8am-8am the following day: $1.50 per entry"
+},
+{
+"carpark": "D'Resort",
+"category": "East",
+"wk1": "Mon-Thu (excluding PH, Eve of PH & Sch Holiday) $0.026/min; Max/day: $17; Fri-Sun (Including PH, Eve of PH & Sch Holiday) $0.035/min; Max/day: $21.",
+"wk2": "Mon-Thu (excluding PH, Eve of PH & Sch Holiday) $0.026/min; Max/day: $17; Fri-Sun (Including PH, Eve of PH & Sch Holiday) $0.035/min; Max/day: $21.",
+"sat": "Fri-Sun (Including PH, Eve of PH & Sch Holiday) $0.035/min; Max/day: $21.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Downtown East",
+"category": "East",
+"wk1": "Mon-Thu (excluding PH, Eve of PH & Sch Hol) Bef 5pm: $0.028/min; Max/day: $16; Free weekday 12.00pm-2.00pm parking",
+"wk2": "Mon-Thu (excluding PH, Eve of PH & School Holiday) 5.00pm-12.00am: $2.45 per entry. Max/day:$16; Fri: $3.40 per entry.",
+"sat": "Fri-Sat (Including PH, Eve of PH & School Holiday) $0.030 per min; 5.00pm-12.00am: $3.40 per entry. Max/day: $20.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "East Coast Park E1/E2/E3 Off-Street",
+"category": "East",
+"wk1": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)",
+"wk2": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)",
+"sat": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)",
+"sun": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)"
+},
+{
+"carpark": "Eastpoint Mall",
+"category": "East",
+"wk1": "Daily: $1.30 for 1st hr or part thereof, $0.65 for sub. 30min or part thereof.",
+"wk2": "Daily: $1.30 for 1st hr or part thereof, $0.65 for sub. 30min or part thereof.",
+"sat": "Daily: $1.30 for 1st hr or part thereof, $0.65 for sub. 30min or part thereof.",
+"sun": "Daily: $1.30 for 1st hr or part thereof, $0.65 for sub. 30min or part thereof."
+},
+{
+"carpark": "Grand Mercure Roxy Hotel",
+"category": "East",
+"wk1": "Daily: $1.60 per hr",
+"wk2": "Daily: $1.60 per hr",
+"sat": "Daily: $1.60 per hr",
+"sun": "Daily: $1.60 per hr"
+},
+{
+"carpark": "Holiday Inn Express Singapore Katong",
+"category": "East",
+"wk1": "6.01am-10.00am: $0.50 for 1st hr, $0.25 per 15min; 10.01am-6.00pm: $1.00 for 1st hr; $0.32 for sub. 15min.",
+"wk2": "6.01pm-10.00pm: $2.00 for 1st hr, $0.50 per 15min; 10.01pm-6.00am: $2.80 per entry",
+"sat": "6.01am-10.00am: $0.60 for 1st hr, $0.45 per 15min; 10.01am-9.00pm: $2.50 for 1st hr, $0.60 per 15min. 9.01pm-6.00am: $2.80 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Hotel Indigo Singapore Katong",
+"category": "East",
+"wk1": "6.01am-10.00am: $0.50 for 1st hr, $0.25 per 15min; 10.01am-6.00pm: $1.00 for 1st hr; $0.32 for sub. 15min.",
+"wk2": "6.01pm-10.00pm: $2.00 for 1st hr, $0.50 per 15min; 10.01pm-6.00am: $2.80 per entry",
+"sat": "6.01am-10.00am: $0.60 for 1st hr, $0.45 per 15min; 10.01am-9.00pm: $2.50 for 1st hr, $0.60 per 15min. 9.01pm-6.00am: $2.80 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "i12 Katong",
+"category": "East",
+"wk1": "6.00am-9:59am: $0.61 for 1st hr; $0.25 for sub. 15min; 10am-5:59pm: $1.09 for 1st hr, $0.32 for sub. 15min",
+"wk2": "6pm-5:59am: $3.08 per entry",
+"sat": "6.00am- 9:59am: $0.71 for 1st hr, $0.45 for sub 15 min; 10am- 5:59pm: $1.50 for 1st 30min; $0.66 for sub. 15min; 6pm-5:59am: $3.20 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "IKEA (Tampines)",
+"category": "East",
+"wk1": "Daily 7.00am-11.00pm: free",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Katong Shopping Centre",
+"category": "East",
+"wk1": "7.00am-5.59pm: $1.20/30min",
+"wk2": "Aft 6.00pm: $2.00 per entry",
+"sat": "Same as weekdays",
+"sun": "$2 per entry"
+},
+{
+"carpark": "Katong Square",
+"category": "East",
+"wk1": "6.01am-10.00am: $0.50 for 1st hr, $0.20 for sub. 15min; 10.01am-6.00pm: $1.00 for 1st hr; $0.30 for sub. 15min.",
+"wk2": "6.01pm-10.00pm: $2.00 for 1st hr; $0.50 for sub. 15 min; 10.01pm-6.00am: $2.50 per entry",
+"sat": "6.01am-10.00am: $0.60 for 1st hr; $0.40 for sub. 15min; 10.01am-9.00pm: $2.00 for 1st hr; $0.50 for sub. 15min; 9.01pm-6.00am: $2.50 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Katong V",
+"category": "East",
+"wk1": "$1.64 for the first 1 hour; $0.41 for sub. 15min",
+"wk2": "Per Entry: $2.45 (6.00pm to midnight)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "KINEX Mall",
+"category": "East",
+"wk1": "2.00am-6.00pm:$1.80 for the first hour; $0.50 for sub. 15min",
+"wk2": "6.00pm-2.00am: $2.40 per entry (Grace Period: 10 min)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Lifelong Learning Institute",
+"category": "East",
+"wk1": "6.00am-6.00pm: $1.15 per 30min; 12.00am-6.00am next day: $12 per entry",
+"wk2": "6.00pm-12.00am: $2.00 per entry",
+"sat": "6.00am-1.00pm: $1.15 per 30 min block; 1.00pm-12.00am: $3 per entry; 12.00am-6.00am next day: $12 per entry",
+"sun": "6am-12am: $3 per entry; 12am-6am next day: $12 per entry"
+},
+{
+"carpark": "NTUC Income Tampines Junction",
+"category": "East",
+"wk1": "6.00am-6.00pm: $1.00 per 30min",
+"wk2": "6.00pm-6.00am next day: $2.50 per entry",
+"sat": "6.00am-6.00am next day: $3.00 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Parkway Parade",
+"category": "East",
+"wk1": "2.00am-5.59pm: $1.75 first hour; $0.44 for sub. 15min (or part thereof)",
+"wk2": "6.00pm-1.59am: $3.49/entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Paya Lebar Green",
+"category": "East",
+"wk1": "6.00am-6.00pm: $2.30 per hr.",
+"wk2": "6.00pm-6.00am next day: $3.00 per entry",
+"sat": "6.00am-1.00pm: $2.30 per hr. 1.00pm-6.00am next day: $3.00 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Roxy Square",
+"category": "East",
+"wk1": "7.00am-6.00pm: $0.67 for 1st 30min",
+"wk2": "6.00pm-12.00am: $2.80 per entry. 12.00am-7.00am the following day: $0.79 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Siglap Centre",
+"category": "East",
+"wk1": "12.00am-6.00pm: $1.68 for the first 1 hour; $0.42 for sub. 15min",
+"wk2": "Per Entry: $2.45 (6.00pm to midnight)",
+"sat": "12.00am-6.00pm: $1.85 for the first 1 hour; $0.46 for sub. 15min; 6.00pm-12.00am: $2.78 Per Entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Singapore Expo",
+"category": "East",
+"wk1": "Daily: $1.80 for 1st hr, $1.80 for 2nd hr; $1.50 for sub. 30 min or part thereof",
+"wk2": "Daily: $1.80 for 1st hr, $1.80 for 2nd hr; $1.50 for sub. 30 min or part thereof",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore University of Technology and Design",
+"category": "East",
+"wk1": "Daily: $0.02 per min",
+"wk2": "Daily: $0.02 per min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "SingPost Centre",
+"category": "East",
+"wk1": "6.00am to 5.59pm: $1.90 for 1st hr, $1.00 for sub \u00bd hr or part thereof",
+"wk2": "6.00pm to 5.59am (the next day): $3.00 per entry",
+"sat": "6.00am to 12.59pm: $1.90 for 1st hr; 1.00pm to 5.59am (the next day): $3.00 per entry",
+"sun": "$3.00 per entry"
+},
+{
+"carpark": "Tampines 1",
+"category": "East",
+"wk1": "6.00am-5.59pm: $1.40 for 1st hr; $0.95/30min",
+"wk2": "6.00pm-5.59am: $2.70 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Tampines Mall",
+"category": "East",
+"wk1": "12.00am-5.59pm: $1.35 for 1st hr; $0.45 for sub. 15min or part thereof",
+"wk2": "6.00pm-11.59pm: $2.65 per entry",
+"sat": "3.00am-5.59pm: $2.65 for 1st 2hrs; $0.45 for sub. 15min or part thereof; 6.00pm-11.59pm: $2.65 per entry.12.00am-2.59am: $0.45 for sub. 15min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Tampines Plaza 1 & 2",
+"category": "East",
+"wk1": "8.00am-5.00pm: $1.05 per 30min",
+"wk2": "5.00pm to 1.00am: $2.60 per entry; 1.00am to 8.00am: $2.10 for 1st 120 min; $1.05 sub. 30min",
+"sat": "Same as weekdays",
+"sun": "8.00am-1.00am: $2.60 per entry; 1.00am to 8.00am: $2.10 for 1st 120 min; $1.05 sub. 30min"
+},
+{
+"carpark": "Tanjong Katong Complex",
+"category": "East",
+"wk1": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)",
+"wk2": "7.00am-10.30pm: 60\u00a2 per 30min (capped at $5.00 for 10.30pm-7.00am)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Telepark",
+"category": "East",
+"wk1": "Daily: 7.00am-10.00pm: $1.64 for 1st hr, $1.09 per sub. 30min",
+"wk2": "10.00pm-6.59am next day: $2.18 per hr (additional carpark exit surcharge of $22.00)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Union Food Industrial Centre",
+"category": "East",
+"wk1": "8.00am-6.00pm: $0.49 per 10 min",
+"wk2": "6.00pm-11.00pm: $3.05 per entry. 11.00pm-8.00am next day: $4.36 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Village Hotel Katong (Ex Paramount Hotel)",
+"category": "East",
+"wk1": "8.00am-5.59pm: $1.64 for 1st hr; $0.41 for sub. 15min",
+"wk2": "6.00pm-12.00am: $2.45 per entry",
+"sat": "8.00am-5.59pm: $1.64 for 1st hr; $0.41 for sub. 15min. 6.00pm-12.00am: $2.45 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "White Sands Shopping Centre",
+"category": "East",
+"wk1": "6.00am-5.59pm: $1.35 for 1st hr; $0.90/30min",
+"wk2": "6.00pm-5.59am: $2.45 per entry",
+"sat": "12.00am-5.59pm: $1.50 for 1st hr or part thereof; $1.10 every 30min or part thereof; 6.00pm-11.59pm: $2.45 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "10 Raeburn Park",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm : $2.57 for 1st hr or part thereof, $1.26 sub. 30 min or part thereof.",
+"wk2": "5.00pm-6.59am next day: $2.57 per entry.",
+"sat": "Same as weekdays",
+"sun": "7am-6.59am next day: $2.57 per entry"
+},
+{
+"carpark": "1557 Keppel Road",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $5.45 for 1st 2 hrs, $1.26 every sub 30min.",
+"wk2": "6.00pm-7.00am (next day): $2.67 per entry.",
+"sat": "7.00am-6.00pm: $2.57 for 1st hr, $1.26 every sub. 30 min. 6.00pm-7.00am next day: $2.67 per entry",
+"sun": "7am-7am next day: $2.67 per entry"
+},
+{
+"carpark": "18 Robinson",
+"category": "South & CBD",
+"wk1": "12.00am-5.59pm: $3.03 half hourly",
+"wk2": "6.00pm-11.59pm: $3.24 per entry",
+"sat": "Same as weekdays",
+"sun": "12.00am to 11.59pm: $3.24 per entry"
+},
+{
+"carpark": "50 Armenian St",
+"category": "South & CBD",
+"wk1": "7.00am-11.00am: $1.31 per 30 min. 11.00am-5.00pm: $1.53 per 30 min.",
+"wk2": "5.00pm-7.00am:$0.65 per 30 min.",
+"sat": "Same as weekdays",
+"sun": "7.00am-2.00pm: $0.65 per 30 min. 2.00pm-5.00pm: $0.82 per 30 min. 5.00pm-7.00am:$0.65 per 30 min."
+},
+{
+"carpark": "61 Robinson",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $2.40 per 30min",
+"wk2": "5.00pm-12.00am: $3.00 per entry. $20.00 per entry after 12midnight",
+"sat": "Charges same as weekdays, but $2.50 per entry after 1.00pm",
+"sun": "7.00am-12.00am: $3.00 per entry"
+},
+{
+"carpark": "Amara Hotel",
+"category": "South & CBD",
+"wk1": "8.00am-4.59pm: $2.20 per 30 min",
+"wk2": "5.00pm-7.59am (next day) : $3.00 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am the following day: $3.00 per entry"
+},
+{
+"carpark": "Asia Square",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $1.10 per 10 min or part thereof.",
+"wk2": "6.00pm-6.59am: $5.50 per entry.",
+"sat": "7.00am-6.59am next day: $5.50 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Bangkok Bank Building",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.50 per 30min or part thereof.",
+"wk2": "5.00pm-11.00pm: $3.20 per 30min (Last entry 7.00pm)",
+"sat": "7.00am-3.00pm: $2.50 per 30min. 3.00pm-11.00pm: $3.20 per 30min (Last Entry 3.00pm)",
+"sun": "Closed"
+},
+{
+"carpark": "Beach Centre",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.16 for 1st 30min; $1.62 per sub.30min",
+"wk2": "6.00pm-7.00am the following day: $4.32 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am the following day: $4.32 per entry"
+},
+{
+"carpark": "Berjaya Hotel",
+"category": "South & CBD",
+"wk1": "8.30am-5.00pm: $1.00 per 30min",
+"wk2": "5.00pm-10.00pm: $1.00 per hr; After 10.00pm: Free",
+"sat": "Same as weekdays",
+"sun": "8.30am-10.00pm: $1.00 per hr; 10.00pm-8.30pm: Free"
+},
+{
+"carpark": "Bugis Junction",
+"category": "South & CBD",
+"wk1": "12.00am-5.59pm: $2.60 for 1st hr; $0.65 for sub. 15min or part thereof",
+"wk2": "6.00pm-11.59pm:Mon-Thu: $3.30 per entry. Fri: $3.30 for 1st 2 hrs; $0.65 for sub. 15 min or part thereof",
+"sat": "$3.30 for 1st 2 hrs; $0.65 for sub. 15 min or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Bugis+",
+"category": "South & CBD",
+"wk1": "12.00am-5.59pm: $2.20 for 1st hr; $0.55 for sub. 15 min",
+"wk2": "6.00pm-11.59pm: Mon-Thu: $3.30 per entry; Fri: $3.30 for 1st 2hrs; $0.55 for sub. 15 min.",
+"sat": "$3.30 for 1st 2hrs; $0.55 for sub. 15 min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Burlington Square",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: $0.04 per min.",
+"wk2": "5.00pm-6.59am: $2.20 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "CapitaGreen",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.20 every 30 min",
+"wk2": "6.00pm-6.59am (next day): $3.80 per entry",
+"sat": "7.00am-12.59pm: $3.20 every 30 min; 1pm-6.59am (next day): $3.80 per entry",
+"sun": "$3.80 per entry"
+},
+{
+"carpark": "Capital Square",
+"category": "South & CBD",
+"wk1": "8.00am-6.00pm: $2.40 per 30min",
+"wk2": "6.00pm-8.00am: $3.60 per entry",
+"sat": "8.00am to 8.00am next day: $3.60 per entry",
+"sun": "8.00am to 8.00am next day: $3.60 per entry"
+},
+{
+"carpark": "Capital Tower",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $2.90 every 30 min",
+"wk2": "6.00pm-6.59am next day: $3.80 per entry",
+"sat": "7.00am-12.59pm: $2.90 every 30 min; 1.00pm-6.59am next day: $3.80 per entry",
+"sun": "7.00am-6.59am next day: $3.80 per entry"
+},
+{
+"carpark": "Capitol Piazza",
+"category": "South & CBD",
+"wk1": "11.00am-5.59pm: $2.45 for 1st hr, $0.55 for sub 15 min.",
+"wk2": "6.00pm-10.59pm: $3.45 per entry.",
+"sat": "Sat-Mon 11.00am-10.59am: $2.20 for 1st 2 hr, $0.55 for sub 15 min.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Carlton Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-10.00pm: $3.50 for 1st hr; $1.50 for for sub. \u00bd hr or part thereof.",
+"wk2": "10.01pm-6.59am: $6.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Centennial Tower",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"wk2": "6.00pm-7.00am: $3.00 per entry. Mon-Thurs (Overnight Parking): 12.00am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.\u00bd hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Central Mall",
+"category": "South & CBD",
+"wk1": "7.01am-5.00pm: $2.40 for 1st hr; $1.20 for sub. 30min",
+"wk2": "5.01pm-7.00am next day: $3.60 per entry",
+"sat": "Same as weekdays",
+"sun": "7.01am-7.00am next day: $3.60 per entry"
+},
+{
+"carpark": "Central \u00a9",
+"category": "South & CBD",
+"wk1": "6.00am-5.00pm: $2.24 for 1st hr or part thereof; $1.12 for sub. \u00bd hr or part thereof",
+"wk2": "5.00pm-6.00am next day: $3.56 per entry",
+"sat": "Same as weekdays",
+"sun": "6.00am-5.59am the next day: $3.56 per entry"
+},
+{
+"carpark": "Chijmes",
+"category": "South & CBD",
+"wk1": "8.00am-5.59pm: $0.65 per 15 min.",
+"wk2": "6.00pm-10.59pm: Sun-Thurs: $0.71 per 15 min. Fri: $0.76 per 15 min. 11.00pm-7.59am: Sun-Thurs: $0.50 per 15 min. Fri: $0.55 per 15 min.",
+"sat": "8.00am-5.59pm: $0.71 per 15 min. Fri, Sat, PH Eve, PH: 6.00pm-10.59pm: $0.76 per 15 min. 11.00pm-7.59am: $0.55 per 15 min.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "China Square Central",
+"category": "South & CBD",
+"wk1": "8.00am-6.00pm: $1.90 per \u00bd hr or part thereof.",
+"wk2": "6.00pm-8.00am next day: $3.20 per entry. (12 midnight-6.00am: Closed)",
+"sat": "6.00am-8.00am next day: $3.20 per entry. (12 midnight-6.00am: Closed)",
+"sun": "8.00am-6.00am next day: $3.20 per entry. (12 midnight-6am: Closed)"
+},
+{
+"carpark": "Chinatown Point",
+"category": "South & CBD",
+"wk1": "7.01am-5.00pm: $1.96 (with 9% GST) for every 30min or part thereof.",
+"wk2": "5.01pm-7.00am: $3.82 (with 9% GST) per entry.",
+"sat": "7.01am-5.00pm: $1.96 (with 9% GST) for every 30min or part thereof. 5.01pm-7.00am: $3.82 (with 9% GST) per entry.",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "City Gate",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: $2.00 per hr.",
+"wk2": "5.00pm-11.59pm: $3.00 per entry; 12.00am-6.59am the following day: $4.36 per entry.",
+"sat": "Same as weekdays",
+"sun": "7.00am-11.59pm: $3.00 per entry; 12.00am-6.59am the following day: $4.36 per entry."
+},
+{
+"carpark": "Clarke Quay",
+"category": "South & CBD",
+"wk1": "7.00am-6.59am (next morning): 1st hour @ $1.60, $0.55 for subsequent 15 min or part thereof",
+"wk2": "7.00am-6.59am (next morning): 1st hour @ $1.60, $0.55 for subsequent 15 min or part thereof",
+"sat": "Same as weekdays",
+"sun": "7.00am to 6.59am (next morning): $3.00 per entry."
+},
+{
+"carpark": "Clarke Quay Central",
+"category": "South & CBD",
+"wk1": "6.00am-5.00pm: $2.24 for 1st hr or part thereof; $1.12 for sub 30min or part thereof.",
+"wk2": "5.00pm-6.00am the followng day: $3.56 per entry",
+"sat": "Same as weekdays",
+"sun": "6.00am-5.59am the followng day: $3.56 per entry"
+},
+{
+"carpark": "Conrad Centennial Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr (Millenia Singapore - Basement Carpark)",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12.00am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub. hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Copthorne King's Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-12.00am: $4.00 for 1st hr; $1.50 for sub \u00bd hr",
+"wk2": "12.00am-7.00am (next day): $4.00 for 1st hr; $2 for sub \u00bd hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "DUO Tower",
+"category": "South & CBD",
+"wk1": "8.00am-5.59pm: $3.05 for 1st hr, $0.81 for sub 15min",
+"wk2": "6.00pm to 11.59pm $3.82/entry; 12.00am-7.59am: $3.82/entry",
+"sat": "Same as weekdays",
+"sun": "12.00am-11.59pm: $3.82/entry"
+},
+{
+"carpark": "Far East Square",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $4.36 for 1st hr; $1.09 sub 15 min",
+"wk2": "6.00pm-12.00am: $3.27 per entry.",
+"sat": "$3.27 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Far Eastern Bank Building",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.50 per 30min",
+"wk2": "6.30pm-7.00am: $3.20 per entry",
+"sat": "7.00am-1.00pm: $2.50 per 30min; 1.00pm-7.00am: $3.20 per entry",
+"sun": "Closed"
+},
+{
+"carpark": "Fortune Centre",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $3.25 per hr",
+"wk2": "5.00pm-7.00am next day: $5.60 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Fraser Residence River Promenade",
+"category": "South & CBD",
+"wk1": "7.01am-6.00pm: $4.00 for 1st hr; $2.50 for sub hr or part thereof.",
+"wk2": "6.01pm-7.00am: $4.50 per entry",
+"sat": "Same as weekdays",
+"sun": "7.01am-6.00pm: $4.50 per entry. 6.01pm-7.00am: $4.50 per entry"
+},
+{
+"carpark": "Fu Lu Shou Complex",
+"category": "South & CBD",
+"wk1": "8.00am to 5.00pm: $1.20 per 30min",
+"wk2": "5.00pm-11pm: $2.20 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Fullerton Hotel",
+"category": "South & CBD",
+"wk1": "7.01am-6.00pm: $1.30 per 10 min",
+"wk2": "6.01pm-8pm: $6.90 per entry. 8.01am-12.00am: $1.30 per 10 min. 12.01am-7.00am-$8 per entry",
+"sat": "7.01am-12.00am: $6.90 per entry; 12.01am-7.00am-$8 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Funan",
+"category": "South & CBD",
+"wk1": "12.00am-5.59pm: $2.40 for 1st hr, $0.65 for sub 15min.",
+"wk2": "6.00pm-11.59pm: $3.30 per entry.",
+"sat": "12.00am-2.59pm: Every 15min of part thereof at $0.65. 3am-5.59pm: $2.60 for 1st 2hr, $0.65 for sub 15min or part thereof . 6.00pm to 11.59pm: $3.30 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Furama City Centre Singapore",
+"category": "South & CBD",
+"wk1": "5.59am-6.00pm: $1.70 per 30min",
+"wk2": "6.00pm-5.59am the followng day: $3.21 per entry",
+"sat": "Same as wkdays",
+"sun": "5.59am-6.00pm: $3.21 per entry"
+},
+{
+"carpark": "Furama Riverfront Singapore",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.07 per \u00bd hr",
+"wk2": "5.00pm-7.00am the followng day: $6.42 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Genting Centre",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $3.00 for 1st hr, $2.00 for sub 30min.",
+"wk2": "7.00pm-7.00am the followng day: $3.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00pm: $3.00 per entry. After 7.00pm: $3.00 per entry."
+},
+{
+"carpark": "Golden Landmark Shopping Complex",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $2.35 for 1st hr $1.07 for sub 30min or part thereof",
+"wk2": "5.00pm-8.00am: $2.68 per entry.",
+"sat": "Same as weekdays",
+"sun": "8.00am-8.00am the following day: $2.68 per entry."
+},
+{
+"carpark": "Golden Mile Tower",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $2.82 per hr",
+"wk2": "7.00pm-7.00am the following day: $2.31 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "GR.iD",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.20 for 1st hr, $1.80 sub 30min",
+"wk2": "6.00pm-10.59pm: $4.50 per entry. 11pm-6.59am: $5.50 per entry.",
+"sat": "Same as weekdays",
+"sun": "7am-11.59pm: $4.50 per entry. 12.00am-6.59am: $5.50 per entry."
+},
+{
+"carpark": "Grand Copthorne Waterfront Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $3.75 for 1st hr; $2.14 for sub. hr",
+"wk2": "5.00pm-7.00am next day: $4.28 per entry",
+"sat": "Same as weekdays",
+"sun": "7am to 7am next day: $5.00 per entry"
+},
+{
+"carpark": "Grand Park City Hall Hotel",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $3.28 for 1st hr; $1.55 for sub. 30 min",
+"wk2": "5.00pm-8.00am next day: $5.35 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Great Eastern Centre",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $2.30 per 30min (Car park at China square central; B2 closed from 12.00am-6.00am daily)",
+"wk2": "5.00pm-8.00am the following day: $3.30 per entry",
+"sat": "8.00am-8.00am the following day: $3.30 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Great World City",
+"category": "South & CBD",
+"wk1": "6.01am-5.00pm: $1.80 per hr + GST; $0.90 + GST every sub 30min",
+"wk2": "5.01pm-6.00am: $3.50 per entry + GST",
+"sat": "6.01am to 6.00am next day: $1.80 per hr + GST; $0.90 + GST every sub 30min. (Max. of $6 per entry + GST)",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Guoco Midtown",
+"category": "South & CBD",
+"wk1": "Car Park A: 7.00am-4.59pm: $2.80 for 1st hr; $1.40 for sub. 30 min. Car Park B: 7.00am-4.59pm: $2.40 for 1st hr; $1.20 for sub. 30 min.",
+"wk2": "Car Park A: 5.00pm-6.59am: $3.20 per entry. Car Park B: 5.00pm-6.59am: $3.60 per entry.",
+"sat": "Car Park A & B: 7.00am-6.59am (next day): $1.20 per 30 min; capped at $3.20 per day.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Guoco Midtown II",
+"category": "South & CBD",
+"wk1": "7.00am-6.59am: $2.80 for 1st hr; $1.40 for every sub. 30 min.",
+"wk2": "7.00am-6.59am: $2.80 for 1st hr; $1.40 for every sub. 30 min.",
+"sat": "7.00am-6.59am: $1.40 per 30 min.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Guoco Tower",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: $4.10 per 30 min for Carpark A. $2.50 per 30 min for Carpark B.",
+"wk2": "5.00pm-6.59am: $3.50 per entry.",
+"sat": "7.00am-6.59am (the next day): $3.50 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Harbourfront Centre",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $1.60 for 1st hr; $0.80 for sub. 30 min",
+"wk2": "6.00pm-4.00am: $3.20 per entry; 4.00am-7.00am: $2.50 per hr",
+"sat": "7.00am-6.00pm: $1.80 for 1st hr; $0.90 for sub. 30 min. 6.00pm-4.00am: $3.50 per entry; 4.00am-7.00am: $2.50 per hr.",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Havelock 2",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $1.60 per 30min",
+"wk2": "6.00pm-6.59am: $3.20 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am next day: $3.20 per entry."
+},
+{
+"carpark": "Holiday Inn Singapore Atrium",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: S$2.00 per hr",
+"wk2": "7.00am-7.00pm: S$2.00 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Hong Leong Building",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.00 per 30min",
+"wk2": "6.00pm-6.59am next day: $2.00 per hr",
+"sat": "7.00am-12.59pm: $3.00 per 30min; 1.00pm-6.59am: $2.00 per hr",
+"sun": "7.00am-6.59am next day: $2.00 per hr"
+},
+{
+"carpark": "Hotel Grand Pacific",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.50 per 30 min.",
+"wk2": "5.00pm-7.00am next day: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am to 7.00am next day: $4.00 per entry"
+},
+{
+"carpark": "Hub Synergy Point",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.60 per hr",
+"wk2": "6.00pm-12.00am: $1.00 per hr",
+"sat": "7.00am-6.00pm: $2.60 per hr; 6.00pm-12.00am: $1.00 per hr",
+"sun": "7.00am-12.00am next day: $1.00 per hr"
+},
+{
+"carpark": "Ibis Singapore On Bencoolen Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.64 per 30min.",
+"wk2": "5.00pm-7.00am next day: $4.58 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Icon Village",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.64 per \u00bd hr or part thereof.",
+"wk2": "5.00pm-7.00am next day: $3.27 per entry",
+"sat": "7.00am-1.00pm:$1.64 per \u00bd hr or part thereof. 1.00pm-7.00am next day: $3.27 per entry",
+"sun": "7.00am-7.00am next day: $3.27 per entry"
+},
+{
+"carpark": "Income At Raffles",
+"category": "South & CBD",
+"wk1": "2.00am-6.30pm: $3.20 per 30min",
+"wk2": "6.30pm-2.00am the following day: $3.70 per entry",
+"sat": "2.00am-2.00pm: $3.20 per 30min; 2.00pm-2.00am the following day: $3.70 per entry.",
+"sun": "2.00am-6.29am: $3.20 per 30min; 6.30am-2.00am the following day: $3.70 per entry."
+},
+{
+"carpark": "Inter-continental Singapore Hotel",
+"category": "South & CBD",
+"wk1": "12.00am-5.59pm: $2.60 for 1st hr; $0.43 for sub. 10min",
+"wk2": "6.00pm-11.59pm:Mon-Thu: $3.30 per entry. Fri: $3.30 for 1st 2 hrs; $0.35 for sub. 10 min or part thereof",
+"sat": "12.00am-11.59pm:$3.30 for 1st 2 hrs; $0.35 for sub. 10 min or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "InterContinental Singapore Robertson Quay",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $3.50 for 1st hr, $2.00 for next sub hr.",
+"wk2": "6.00pm-10.00pm: $5.00 per entry. 10.00pm-7.00am the following day: $2.00 for next sub 30 min.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "International Plaza",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.20 per 30 min",
+"wk2": "5.00pm-7.00am the following day: $3 per entry",
+"sat": "7.00am-3pm: $2.20 per 30 min; 3pm-7.00am the following day: $3 per entry",
+"sun": "7am-7am the following day: $3 per entry"
+},
+{
+"carpark": "Keck Seng Tower",
+"category": "South & CBD",
+"wk1": "8.00am-6.00pm: $2.50 per \u00bd hr",
+"wk2": "6.00pm-10pm: $2.50 per entry",
+"sat": "8.00am-2pm: $2.50 per \u00bd hr; 2pm-10pm: $2.50 per entry",
+"sun": "Closed"
+},
+{
+"carpark": "Keppel Bay Tower / Harbourfront Tower One",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $1.03 per \u00bd hr",
+"wk2": "7.00pm-1am: $3.10 per entry; 1am-7.00am: $3.10 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "klapsons, The Boutique Hotel",
+"category": "South & CBD",
+"wk1": "6.30am-6.30pm: $3 for 1st 3hr, $1.50 for next sub 30min",
+"wk2": "6.30pm to 6.30am - $ 4.00",
+"sat": "After 2pm - $4.00",
+"sun": "$4.00"
+},
+{
+"carpark": "Landmark Village Hotel",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm:$2.35 for 1st hr; $1.07 for sub 30min.",
+"wk2": "5.00pm-8.00am the following day: $2.68 per entry.",
+"sat": "Same as weekdays",
+"sun": "8.00am to 8.00am next day: $2.68 per entry."
+},
+{
+"carpark": "M Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.80 per 30min",
+"wk2": "6.00pm-7.00am next day: $5.80 per entry",
+"sat": "7.00am-1.00pm: $2.80 per 30min; after 1.00pm-7.00am next day: $5.80 per entry",
+"sun": "7.00am to 7.00am next day: $5.80 per entry"
+},
+{
+"carpark": "Mandarin Oriental Hotel",
+"category": "South & CBD",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Manulife Tower",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $2.60 per 30min",
+"wk2": "6.00pm-6.00am next day: $3.20 per entry",
+"sat": "6.00am-8.00pm: $3.20 per entry car park closed at 8.00pm",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Barrage",
+"category": "South & CBD",
+"wk1": "5.00am-6.00pm: $0.025 per min for the 1st 5hr, $0.05 per min for next sub. hr",
+"wk2": "6.01pm-12.00am: $0.02 per min; 12.01am-4.59am: $0.05 per min",
+"sat": "Same as weekdays",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Bay Financial Centre Tower 1",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.20 per 10 min block or part thereof",
+"wk2": "6.00pm-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof.",
+"sat": "6.00am-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Bay Financial Centre Tower 2",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.20 per 10 min block or part thereof",
+"wk2": "6.00pm-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof.",
+"sat": "6.00am-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Bay Financial Centre Tower 3",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.20 per 10 min block or part thereof",
+"wk2": "6.00pm-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof.",
+"sat": "6.00am-6.00am the next day: $3.27 for 1st 4hrs; $0.31 for sub. 10 min block or part thereof",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Marina Bay Link Mall",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.18 per 10 min block or part thereof",
+"wk2": "6.00pm-6.00am the next day: $3.21 for 1st 4hrs; $0.30 for sub. 10 min block or part thereof.",
+"sat": "6.00pm-6.00am the next day: $3.21 for 1st 4hrs; $0.30 for sub. 10 min block or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Bay Sands",
+"category": "South & CBD",
+"wk1": "$14 for 1st hr, $1.50 for every sub \u00bd hr. Max charge: $32 per 24 hours",
+"wk2": "$14 for 1st hr, $1.50 for every sub \u00bd hr. Max charge: $32 per 24 hours",
+"sat": "Same as weekdays",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Mandarin Hotel",
+"category": "South & CBD",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina One",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $3.00 per 30 min",
+"wk2": "6.00pm-5.590am (next day): $3.50 per entry.",
+"sat": "6.00pm-5.590am (next day): $3.50 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Square",
+"category": "South & CBD",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Millenia Singapore (Basement Car Park)",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12.00am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.\u00bd hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Millenia Walk (Basement Car Park)",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12.00am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.\u00bd hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Millenia Walk (Surface parking @ L1)",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $7.40 for 1st \u00bd hr; $2.80 every sub. \u00bd hr.",
+"wk2": "6.00pm-6.59am: $7.40 for 1st 2hrs; $2.80 every sub. \u00bd hr.",
+"sat": "7.00am-7.00am (next day): $7.40 for 1st 2hrs; $2.80 every sub. \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "National Gallery",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $1.40 per 30min.",
+"wk2": "6.00pm-1.00am: $3.30 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Neil Road Off-Street",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.20 per 30 min",
+"wk2": "5.00pm-7.00am the next day: $0.60 per 30 min. Charges capped at $5.60 for parking from 10.30pm-7.00am the next day",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am the next day: $0.60 per 30 min. Charges capped at $5.60 for parking from 10.30pm-7.00am the next day"
+},
+{
+"carpark": "North Bridge Centre",
+"category": "South & CBD",
+"wk1": "8.00am-4.59pm: $3.34 per hr",
+"wk2": "5.00pm-7.59am the following day: $4.45 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am the following day: $4.45 per entry"
+},
+{
+"carpark": "Novotel Clarke Quay",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $1.07 per hr",
+"wk2": "5.00pm-7.00am: $3.21 per entry",
+"sat": "7.00am-1pm: $1.07 per hr; 1pm-7.00am next day: $3.21 per entry",
+"sun": "$3.21 per entry"
+},
+{
+"carpark": "NTUC Income Centre",
+"category": "South & CBD",
+"wk1": "6.30am-5.00pm: $1.10 per every 30min",
+"wk2": "5.00pm-11.00pm: $3.00 per entry. After 11.00pm - closed",
+"sat": "Same as weekdays",
+"sun": "12.00am-12.00am the following day: $3.00 per 4 hr block."
+},
+{
+"carpark": "NTUC Prinsep House",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $1.25 per 30min",
+"wk2": "7.01pm-6.59am: $3.50 per entry",
+"sat": "7.00am-5.00pm: $1.25 per 30min; 5.01pm-6.59am: $3.50 per entry",
+"sun": "7.00am-6.59am: $3.50 per entry"
+},
+{
+"carpark": "OCBC Centre",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $2.60 per 30min",
+"wk2": "6.00pm-12.00am: $3.30 per entry; 12.00am-6.00am the followng day: $3.30 per hr.",
+"sat": "6.00pm-12.00am: $3.30 per entry; 12.00am-6.00am: $3.30 per hr.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Odeon 331/333",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.50 for 1st hr; $1.25 for every sub \u00bd hr",
+"wk2": "6.00pm-7.00am: $5 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "One Fullerton",
+"category": "South & CBD",
+"wk1": "7.01am-6.00pm: $1.30 per 10 min",
+"wk2": "6.01pm-8.00pm: $6.90 per entry. 8.01pm-12.00am: $1.30 per 10min. 12.01am-7.00am: $8 per entry",
+"sat": "7.01am-12.00am: $6.90 per entry; 12.01am-7.00am-$8 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "One George Street",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.50 per 30min",
+"wk2": "6.00pm-7.00am: $3.60 per entry",
+"sat": "7.00am-1.00pm: $2.50 per 30min; 1.00pm-7.00am the following day: $3.60 per entry.",
+"sun": "7.00am-7.00am the following day: $3.60 per entry."
+},
+{
+"carpark": "One Raffles Place",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm : $3.27 per \u00bd hr",
+"wk2": "5.00pm-6.59am next day: $3.82 per entry",
+"sat": "7.00am-6.59am next day: $3.82 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "One Raffles Quay",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.18 per 10min",
+"wk2": "6.00pm-6.00am next day: $3.21 for 1st 4hrs; $0.30 for sub.10min",
+"sat": "6.00pm-6.00am next day: $3.21 for 1st 4hrs; $0.30 for sub.10min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "One Shenton",
+"category": "South & CBD",
+"wk1": "7.00am-6.59pm: $5.00 for 1st hr; $0.10 for next sub. min.",
+"wk2": "7.00pm-6.59am the following day: $3.50 per entry.",
+"sat": "7.00am-6.59am the following day: $3.50 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "OUE Bayfront",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $1.09 per 10min block or part thereof (S$6.54 per hour).",
+"wk2": "6.00pm-6.59am next day: $3.84 per entry. 6.00pm to 11.59pm (if next day is PH) - S$3.84 per entry",
+"sat": "7.00am-2.59pm: $1.09/10min block. 3.00pm-11.59am next day: $3.84 per entry.",
+"sun": "$3.84 per entry"
+},
+{
+"carpark": "OUE Downtown 1",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: $2.70 per 30 min",
+"wk2": "5.00pm-6.59am the following day: $2.70 per entry",
+"sat": "7.00am-6.59am the following day: $2.70 per entry",
+"sun": "7.00am-6.59am the following day: $2.70 per entry"
+},
+{
+"carpark": "OUE Downtown 2",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: $2.70 per 30 min",
+"wk2": "5.00pm-6.59am the following day: $2.70 per entry",
+"sat": "7.00am-6.59am the following day: $2.70 per entry",
+"sun": "7.00am-6.59am the following day: $2.70 per entry"
+},
+{
+"carpark": "Pan Pacific Hotel",
+"category": "South & CBD",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Parklane Shopping Mall",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $3.30 for 1st hr; $1.80 for sub. 30min.",
+"wk2": "7.00pm-7.00am the followng day: $3.30 for 1st hr; $1.80 for sub. 30min.",
+"sat": "Same as weekdays",
+"sun": "Carpark Closed"
+},
+{
+"carpark": "PARKROYAL On Beach Road",
+"category": "South & CBD",
+"wk1": "7.00am-4.59pm: Multi Storey Carpark - $2.50 for 1st hr; $1.50 for sub. 30min. Hotel Driveway - $6.00 for 1st hr; $2.00 for sub. 30min.",
+"wk2": "5.00pm-6.59am the followng day: Multi Storey Carpark - $2.50 per entry. Hotel Driveway - $6.00 per entry.",
+"sat": "7am-12.59pm: Multi-Storey Carpark-$2.50 for 1st hr; $1.50 for sub. 30min. Hotel Driveway-$6 for 1st hr; $2 for sub. 30min. 1pm-7am: Multi-Storey Carpark-$2.50 per entry; Hotel Driveway-$6 per entry.",
+"sun": "Multi-Storey Carpark - $2.50 per entry. Hotel Driveway - $6.00 per entry."
+},
+{
+"carpark": "PARKROYAL On Pickering",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $5.00 for 1st hr; $2.50 for sub. 30min.",
+"wk2": "5.00pm-8.00am the following day: $5.00 for 1st hr; $2.50 for sub. 30min.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Peninsula Excelsior Hotel",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $3.50 for 1st hr; $2.00 for sub 30min",
+"wk2": "6.00pm-5.59am next day: $6.00 per entry",
+"sat": "6.00am-5.59pm: $4.00 for 1st hr; $2.50 for sub 30min. 6.00pm-5.59am next day: $6.00 per entry",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "People's Park Centre",
+"category": "South & CBD",
+"wk1": "7.00am-7.00pm: $3.80 per hr",
+"wk2": "7.00pm-7.00am next day: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "People's Park Complex",
+"category": "South & CBD",
+"wk1": "12am-6pm: $3.38 for 1st hr; $0.84 for sub. 30min.",
+"wk2": "6.00pm-12am: $5.07 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Raffles City Shopping Centre",
+"category": "South & CBD",
+"wk1": "8.00am-5.59pm: $2.60 for 1st hr; $0.65 for sub. 15min",
+"wk2": "6.00pm-7.59am next day: $3.25 per entry",
+"sat": "8.00am-7.59am (the next day): $2.60 for 1st 2 hr; $0.65 for sub. 15min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Raffles Hotel",
+"category": "South & CBD",
+"wk1": "6.00am-10.59pm: $5 per 1st hr; $2 for sub. 30min",
+"wk2": "11.00pm-5.59am: $4 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Rendezvous Hotel",
+"category": "South & CBD",
+"wk1": "7.00am-7.00am the following day: $3.70 for 1st hr; $1.90 for sub.30min",
+"wk2": "7.00am-7.00am the following day: $3.70 for 1st hr; $1.90 for sub.30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Republic Plaza",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $3.33 per \u00bd hr or part thereof.",
+"wk2": "Aft 5.00pm: $3.63 per entry",
+"sat": "7.00am-7.00am next day: $3.63 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Resorts World Sentosa (RWS)",
+"category": "South & CBD",
+"wk1": "Monday to Thursday (excluding PH): 12.00am-11:59pm: $6.50 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $13.10 per day.",
+"wk2": "Monday to Thursday (excluding PH): 12.00am-11:59pm: $6.50 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $13.10 per day.",
+"sat": "Friday to Sunday and Public Holiday: 12.00am-11:59pm: $9.70 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $16.30 per day.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Riverside Point",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $2.51 for 1st hr; $0.63 for sub. 15min.",
+"wk2": "6.00pm-12.00am: $3.82 per entry.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Robertson Walk",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.65 for 1st hr; $0.65 for sub. 30min.",
+"wk2": "6.00pm-6.00am next day: $4.35 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Robinson 77",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.50 per 30min",
+"wk2": "5.00pm-11.00pm: $3.00 per entry",
+"sat": "7.00am-2.00pm: $2.50 per 30min; 2.00pm-11.00pm: $3.00 per entry",
+"sun": "7.00am-7.00am next day: $3.00 per entry"
+},
+{
+"carpark": "School of the Arts, Singapore (SOTA)",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $0.04 per min.",
+"wk2": "6.00pm-2.00am next day: $5.00 per entry. 2.01am-5.59am: $5 additional fee for overnight parking",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "SGX Centre",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $3.05 per 30 min",
+"wk2": "6.00pm-10.00pm: $3.76 per entry (Car Park closes at 10.00pm daily)",
+"sat": "7.00am-10.00pm: $3.76 per entry",
+"sun": "Same s Saturday"
+},
+{
+"carpark": "Shenton House",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $3.21 per 30min",
+"wk2": "5.00pm-8.00am: $3.21 per entry",
+"sat": "8.00am-2.00pm: $3.21 per 30min; 2.00pm-8.00am the following day: $3.00 per entry.",
+"sun": "8.00am-8.00am the following day: $3.21 per entry"
+},
+{
+"carpark": "Sim Lim Square",
+"category": "South & CBD",
+"wk1": "8.00am-8.00am the following day: $1.80 per 30min for 1st hr; $0.06 per min.",
+"wk2": "8.00am-8.00am the following day: $1.80 per 30min for 1st hr; $0.06 per min.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sim Lim Tower",
+"category": "South & CBD",
+"wk1": "$1.90 per 30 min all day",
+"wk2": "$1.90 per 30 min all day",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Chinese Cultural Centre",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.45 per 30 min block",
+"wk2": "Aft 5.00pm: $3.82 per entry",
+"sat": "$3.82 per entry",
+"sun": "Same s Saturday"
+},
+{
+"carpark": "Singapore General Hospital (Carpark G)",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: No Entry (Staff Parking Only)",
+"wk2": "5.30pm-9.59pm: $0.036 per min, $2.18 per hr. 10pm-6.59am: $2.16 per entry.",
+"sat": "7.00am-9.59pm: $0.036 per min, $2.18 per hr. 10.00pm-6.59am: $2.16 per entry.",
+"sun": "7.00am-9.59pm: $0.018 per min, $1.09 per hr. 10.00pm-6.59am: $2.16 per entry."
+},
+{
+"carpark": "Singapore General Hospital (Multi-Storey Carpark H)",
+"category": "South & CBD",
+"wk1": "7.00am-9.59pm: $0.019 per min, $1.14 per hr",
+"wk2": "10.00pm-6.59am: $2.16 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am: $2.16 per entry"
+},
+{
+"carpark": "Singapore General Hospital (National Heart Centre Singapore)",
+"category": "South & CBD",
+"wk1": "7.00am-9.59pm: $0.037 per min, $2.22 per hr",
+"wk2": "10.00pm-6.59am: $2.16 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-9.59pm: $0.019 per min, $1.14 per hr; 10.00pm-6.59am: $2.16 per entry"
+},
+{
+"carpark": "Singapore Land Tower",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $3.20 per 30min",
+"wk2": "6.01pm-6.59am the following day: $5.45 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am the following day: $5.45 per entry"
+},
+{
+"carpark": "Six Battery Road",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.20 per 30min",
+"wk2": "6.00pm-6.59am the following day: $3.80 per entry",
+"sat": "7.00am-12.59pm: $3.20 per 30min; 1.00pm-6.59am the following day: $3.80 per entry",
+"sun": "7.00am-6.59am the following day: $3.80 per entry"
+},
+{
+"carpark": "South Beach Tower",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $2.80 for 1st hr; $1.40 per 30 min",
+"wk2": "6.00pm-6.59am: $3.20 per entry.",
+"sat": "6.59am-6.59am the following day:$5.50 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "St Joseph's Church (Victoria Street)",
+"category": "South & CBD",
+"wk1": "7.30am-7.30pm: $1.74 per hr. 7.30am-5.30pm: $6.96 (Capped)",
+"wk2": "7.30pm-10.00pm: $2.73 per hr.",
+"sat": "7.30am-7.30pm: Strictly for church members only. 7.30pm-10pm: $2.73 per hr.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Stamford Court",
+"category": "South & CBD",
+"wk1": "8.00am-6.00pm: $2.64 for 1st hr, $2.04 for sub. 30min",
+"wk2": "6.00pm-8.00am: $2.52 per entry.",
+"sat": "Same as weekdays",
+"sun": "8.00am-6.00pm: $1.32 per hr, 6.00pm-8,00am the following day: $2.52 per entry."
+},
+{
+"carpark": "Sunshine Plaza",
+"category": "South & CBD",
+"wk1": "(Mon to Thurs) 7.00am-9.59pm: $2.00 for 1st hr; $0.04 for next sub. min.",
+"wk2": "(Mon to Thurs) 10.00pm-6.59am the following day: $5.00 per entry",
+"sat": "(Fri to Sat) 7.00am-9.59pm: $2.20 for 1st hr; $0.04 for next sub. min. 10.00pm-6.59am the following day: $5.40 per entry",
+"sun": "7.00am-9.59pm: $2.20 for 1st hr; $0.04 for next sub. min. 10.00pm-6.59am the following day: $5.40 per entry"
+},
+{
+"carpark": "Suntec City",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.60 for 1st hr; $1.30 per 30 min or part thereof",
+"wk2": "5.00pm-4.00am :$3.00 per entry; 4.00am-7.00am: $2.60 for 1st hr; $1.30 per 30 min or part thereof",
+"sat": "7.00am-4.00am: $2.60 for 1st hr; $1.30 for the next 3 hrs; $1.30 per 30 min or part thereof after the 4th hr; 4.00am-7.00am: $2.60 for 1st hr; $1.30 per 30 min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Swissotel Merchant Court Hotel",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $4.50 for 1st hr; $1.50 for next sub 30min",
+"wk2": "5.00pm-8.00am the following day: $4.50 for 1st hr; $1.50 for next sub 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Swissotel Stamford Hotel",
+"category": "South & CBD",
+"wk1": "8.00am-6.00pm: $2.20 for 1st hr; $0.55 for sub. 15min",
+"wk2": "6.00pm-8.00am next day: $3.00 per entry",
+"sat": "8.00am-8.00am next day: $2.20 for 1st 2hr, $0.40 for sub. 15min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Adelphi",
+"category": "South & CBD",
+"wk1": "6.00am-5.00pm: $2.44 per hr; $1.22 per sub. \u00bd hr",
+"wk2": "5.00pm-6.00am next day: $3.27 per entry.",
+"sat": "Same as weekdays",
+"sun": "6.00am-6.00am next day: $2.10 1st 2 hr; $1.20 per sub. hr"
+},
+{
+"carpark": "The Concourse",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $3.21 for 1st hr; $1.605 for sub. 30min.",
+"wk2": "5.00pm-7.00am the following day: $4.28 per entry",
+"sat": "7.00am-12.00pm: $3.20 for 1st hr; $1.50 for sub. 30min. 12.00pm-7.00am: $4.28 per entry.",
+"sun": "$4.00 per entry after 5.00pm"
+},
+{
+"carpark": "The Corporate Office",
+"category": "South & CBD",
+"wk1": "7.01am-5.00pm: $4 per hr",
+"wk2": "5.00pm-7.01am: $2.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Closed"
+},
+{
+"carpark": "The Esplanade",
+"category": "South & CBD",
+"wk1": "$2.30 per hour or part thereof.",
+"wk2": "$2.30 per hour or part thereof.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "The Gateway",
+"category": "South & CBD",
+"wk1": "7.00am-6.00pm: $2.80 for 1st hr; $1.50 for sub. 30 min.",
+"wk2": "6.00pm-7.00am the following day:: $3.05 per entry.",
+"sat": "7.00am-1.00pm: $2.80 for 1st hr; $1.50 for sub. 30 min. 1.00pm-7.00am the following day: $3.05 per entry.",
+"sun": "7.00am-7.00am the following day: $3.05 per entry."
+},
+{
+"carpark": "The Ritz-Carlton Millenia Singapore",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr (Millenia Singapore - Basement Carpark)",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12.00am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.\u00bd hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Sail@Marina Bay",
+"category": "South & CBD",
+"wk1": "6.00am-5.59pm: $4.50 per hr",
+"wk2": "6.00pm-5.59am the following day: $1.50 per hr",
+"sat": "6.00am-12.59pm: $4.50 per hr; 1.00pm onwards: $1.50 per hr",
+"sun": "6.00am-5.59am the following day:$1.50 per hr"
+},
+{
+"carpark": "Tiong Bahru Plaza",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: For 1st hr or part thereof $1.40; $1.00 sub. 30min or part thereof",
+"wk2": "6.00pm-6.00am: Per entry $3.30",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Tong Eng Building",
+"category": "South & CBD",
+"wk1": "7.00am-5.00pm: $2.60 per 30min.",
+"wk2": "5.00pm-11.00pm: $3.00 per entry.",
+"sat": "7.00am-12.00pm: $2.60 per 30min. 12.00pm-11.00pm: $3.00 per entry.",
+"sun": "10.00am-11.00pm: $3.00 per entry."
+},
+{
+"carpark": "UE Square",
+"category": "South & CBD",
+"wk1": "8.00am-5.00pm: $2.18 for 1st hr; $1.09 for sub. hr",
+"wk2": "5.00pm-8.00am next day: $3.27 per entry",
+"sat": "8.00am-1pm: $2.18 for 1st hr; $1.09 for sub. hr; 1pm-8.00am: $3.27 per entry",
+"sun": "$3.27 per entry"
+},
+{
+"carpark": "UOB Plaza (1 & 2)",
+"category": "South & CBD",
+"wk1": "7.00am-5.59pm: Plaza 1 - $3.90 per \u00bd hr or part thereof. Plaza 2 - $3.60 per \u00bd hr or part thereof.",
+"wk2": "6.00pm-11.59pm: $4.00 per entry. Past Midnight Additional $4.00.",
+"sat": "7.00am-11.59pm: $4.00 per entry. Past Midnight Additional $4.00.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "UP@Robertson Quay",
+"category": "South & CBD",
+"wk1": "6.00am-6.00pm: $1.50 for 1st hr; $0.50 for sub. 30min",
+"wk2": "6.00pm-6.00am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Vivocity",
+"category": "South & CBD",
+"wk1": "4.00am-12.00am: $1.60 for 1st hr; $0.80 for sub. 30 min or part thereof.",
+"wk2": "4.00am-12.00am: $1.60 for 1st hr; $0.80 for sub. 30 min or part thereof; 12.00am-4.00am: $3.20 per entry.",
+"sat": "4.00am-12.00am: $2.20 for 1st hr; $1.10 for sub. 30 min or part thereof; 12.00am-4.00am: $4.80 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "100 Pasir Panjang",
+"category": "West",
+"wk1": "7.00am-7.00pm: $1.80 for 1st hr or part thereof; $0.80 for sub. 1 per 2 hr or part thereof",
+"wk2": "7.00pm-7.00am (next day): $3.50 per entry.",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am (next day): $3.50 per entry."
+},
+{
+"carpark": "34 Boon Leat Terrace",
+"category": "West",
+"wk1": "7.00am-6.00pm: $2.20 for 1st hr; $1.10 for sub. 30min",
+"wk2": "6.00pm-7.00am: $2.50 per entry.",
+"sat": "7.00am-1.00pm: $1.60 for 1st hr; $0.80 for sub. 30min; 1.00pm-7.00am: $2.50 per entry",
+"sun": "7.00am-7.00am: $2.50 per entry"
+},
+{
+"carpark": "8 Duke's Road",
+"category": "West",
+"wk1": "7.00am-7.00am: $2.18 per hour (Capped at $10.68),",
+"wk2": "7.00am-7.00am: $2.18 per hour (Capped at $10.68),",
+"sat": "7.00am-7.00am: $2.18 per hour",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Alexandra Retail Centre",
+"category": "West",
+"wk1": "7:00am-6:30pm: $2.50 per hr or part thereof",
+"wk2": "6.30pm-10.00pm: Free; 10.00pm-7.00am: $2.70/hr or part thereof",
+"sat": "7.00am-10.00pm: Free; 10.00pm-7.00am: $2.70/hr or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Anchorpoint Shopping Centre",
+"category": "West",
+"wk1": "7.00am-5.59pm: 1st hour: $1.98/hr or part thereof; 2nd hour: $1.40/hr or part thereof; After 3 hours: $1.00/hr or part thereof",
+"wk2": "After 6.00pm: $2.98 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Ayer Rajah Industrial Estate",
+"category": "West",
+"wk1": "7.00am to 6.00pm: $1.00 per 30min or part thereof (per min. charging)",
+"wk2": "After 6.00pm: $1.00 per entry",
+"sat": "7.00am to 7.00am: $1.00 per entry",
+"sun": "7.00am to 7.00am: $1.00 per entry"
+},
+{
+"carpark": "Bijou",
+"category": "West",
+"wk1": "7.00am-6.00pm: $1.28 for 1st hr; $0.32 for sub. 15min or part thereof",
+"wk2": "6.01pm-6.59am next day: $2.14 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am next day: $2.14 per entry"
+},
+{
+"carpark": "Biopolis 1",
+"category": "West",
+"wk1": "7.00am-5.00pm: $1.20 per hr",
+"wk2": "5.00pm-7.00am: Free parking",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Bukit Panjang Plaza",
+"category": "West",
+"wk1": "12.00am-5.59pm: $2.75 for 1st 2 hrs; $0.45 for sub. 15 min or part thereof",
+"wk2": "6.00pm-11.59pm: $2.75 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Bukit Timah Plaza (Multi-Storey Car Park)",
+"category": "West",
+"wk1": "7.30am-5.00pm: $1.65 per hr",
+"wk2": "5.01pm-7.29.00am: $2.85 per entry",
+"sat": "7.30am-5.00pm: $1.80 per hr; 5.01pm-7.29.00am: $2.85 per entry",
+"sun": "7.30am-5.00pm: $2.85 for first (3) hours or part thereof; $1.65 for each subsequent 1 hour or part thereof; 5.01pm-7.29.00am: $2.85 per entry"
+},
+{
+"carpark": "Bukit Timah Shopping Centre",
+"category": "West",
+"wk1": "7.00am-5.00pm: $1.93 per hr",
+"wk2": "5.01pm-7.00am: $3.64 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Coliwoo Hotel Pasir Panjang",
+"category": "West",
+"wk1": "7.00am-5.00pm: $1.10 per hr",
+"wk2": "5.00pm-7.00am: $1.10 per hr (Capped at $3.03)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Coronation Shopping Plaza",
+"category": "West",
+"wk1": "Daily(7.00am-7.00am): $2.83 per hr",
+"wk2": "Daily(7.00am-7.00am): $2.83 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Devan Nair Institute for Employment and Employability",
+"category": "West",
+"wk1": "6.00am-12 midnight: $0.45 per 15min. No parking after 12 midnight.",
+"wk2": "6.00am-12 midnight: $0.45 per 15min. No parking after 12 midnight.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Dunearn Village (Formerly Link@896)",
+"category": "West",
+"wk1": "Daily 6.30am-6.29pm: $2.80 for the 1st hour, $1.40 sub. 30min or part thereof",
+"wk2": "Daily 6.30pm-6.29am: $2.80 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Fusionopolis 1 & 2",
+"category": "West",
+"wk1": "7.00am-6.00pm: $1.00 per 30 min",
+"wk2": "6.00pm-7.00am : $1.00 per entry",
+"sat": "7.00am-7.00am: $1.00 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Genting Hotel Jurong",
+"category": "West",
+"wk1": "Mon-Thus: $3.00 per hr or part thereof.",
+"wk2": "Mon-Thus: $3.00 per hr or part thereof.",
+"sat": "Fri-Sun: $4.00 per hr.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Gillman Barracks",
+"category": "West",
+"wk1": "8.30am-5.00pm: $0.60 per 30min for 1st 2hr, $3.00 per hr from the 3rd hr",
+"wk2": "5.00pm-8.30am: Free parking",
+"sat": "Free Parking",
+"sun": "Free Parking"
+},
+{
+"carpark": "hillV2",
+"category": "West",
+"wk1": "Daily: $1.53 for 1st hr; $0.92 for every sub. 30min",
+"wk2": "Daily: $1.53 for 1st hr; $0.92 for every sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holland Road Shopping Centre",
+"category": "West",
+"wk1": "Mon-Thurs: 12.00am-9.00pm: $2.40 per 30min or part thereof",
+"wk2": "Mon-Thurs: 9.00pm-12.00am: $5.00 per entry",
+"sat": "Friday/Saturday & eve of PH: 12.00am-9.00pm: $2.40 per 30min or part thereof; 9.00pm-12.00am: $6.00 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "IKEA (Alexandra)",
+"category": "West",
+"wk1": "Daily: $0.06 per minute",
+"wk2": "Daily: $0.06 per minute",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "IMM Building",
+"category": "West",
+"wk1": "First hour - Free (first entry only, excluding public holidays) Second hour of first entry or first hour of subsequent same-day entry - $1.20 sub. 15min - $0.40",
+"wk2": "First hour - Free (first entry only, excluding public holidays) Second hour of first entry or first hour of subsequent same-day entry - $1.20 sub. 15min - $0.41",
+"sat": "First 1 hour - $1.20 (first entry only) sub. 15min - $0.40",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Jem",
+"category": "West",
+"wk1": "Mon-Thurs: 12.00am - 5.59pm: $2.18 1st hr; $0.55 sub. 15min",
+"wk2": "Mon-Thurs: After 6.00pm: $3.27 per entry",
+"sat": "Friday/Saturday & eve of PH: 12.00am-5.59pm: $2.73 1st hr; $0.65 sub. 15min; After 6.00pm: $3.27 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Junction 10",
+"category": "West",
+"wk1": "$1.31 for 1st hr or part thereof; $0.38 for every sub. 15min or part thereof",
+"wk2": "$1.31 for 1st hr or part thereof; $0.38 for every sub. 15min or part thereof",
+"sat": "$2.83 for 1st 2 hr or part thereof; $0.38 for every sub. 15min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Jurong Point Shopping Centre",
+"category": "West",
+"wk1": "7.00am -10.00pm: 1st hr at $1.60; $0.80 every sub. 30min or part thereof",
+"wk2": "10.00pm-7.00am: 1st hr at $1.30; $0.65 every sub. 30min or part thereof",
+"sat": "7.00am -10.00pm: 1st hr at $1.80; $0.90 every sub. 30min or part thereof; 10.00pm-7.00am: 1st hr at $1.30; $0.65 every sub. 30min or part thereof",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Liner @ Tuas",
+"category": "West",
+"wk1": "7.00am -6.00pm: $0.76 per 30min.",
+"wk2": "6.01pm-12.00am: $3.27 per parking session. 12.00am- 6.59am-:$5.45 per parking session.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Lot One",
+"category": "West",
+"wk1": "12.00am-5.59pm: $1.35 for 1st hr; $0.45 for sub. 15min",
+"wk2": "6.00pm-11.59pm: $2.65 per entry;",
+"sat": "3.00am-5.59pm: $2.65 for 1st 2-hrs; $0.45 for sub. 15 min; 6.00pm-11.59pm: $2.65 per entry; 12.00am-2.59am: Sub. 15min or part thereof at $0.45",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Mediapolis",
+"category": "West",
+"wk1": "Mon-Thurs: $0.60 per 30min",
+"wk2": "Mon-Thurs: $0.60 per 30min",
+"sat": "Fri/Sat/Sun/PH: 10.00pm-6.00pm: $0.60 per 30min; 6.00pm-10.00pm: $4.00 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "NUH",
+"category": "West",
+"wk1": "Daily: $0.0375 per min",
+"wk2": "Daily: $0.0375 per min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "One Holland Village",
+"category": "West",
+"wk1": "7.00am-6.00pm: $2.18 for the first 1 hour; $0.55 for sub. 15min",
+"wk2": "6.00pm-7.00am: $3.27 per entry",
+"sat": "6.00pm-7.00am: $3.43 per entry; 7.00am-6.00pm: $2.29 for the first 1 hour; $0.57 for sub. 15min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Perennial Business City (formerly known as Big Box)",
+"category": "West",
+"wk1": "12.01am-5.00pm: $1.63 1st hr; $0.82 sub. 30min",
+"wk2": "5.01pm-12.00am: $2.73 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Queensway Shopping Centre",
+"category": "West",
+"wk1": "8.00am-5.59pm: $1.92 for 1st hr; $1.71 for sub. 30min",
+"wk2": "After 6.00pm: $3.53 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Raffles Holland V Mall",
+"category": "West",
+"wk1": "9.00am-6.00pm: $$2.40 per 30min.",
+"wk2": "Sun to Wed - 6.00pm-9.00am: $2.90 per entry. Thurs to Sat and Public Holiday - $4.50 per entry.",
+"sat": "9.00am-6.00pm: $$2.40 per 30min. Sun to Wed - 6.00pm-9.00am: $2.90 per entry. Thurs to Sat and Public Holiday - $4.50 per entry.",
+"sun": "9.00am-6.00pm: $$2.40 per 30min. Sun to Wed - 6.00pm-9.00am: $2.90 per entry. Thurs to Sat and Public Holiday - $4.50 per entry."
+},
+{
+"carpark": "Rochester Mall",
+"category": "West",
+"wk1": "Daily: $1.70 for 1st hr; $0.85 sub. 30min",
+"wk2": "Daily: $1.70 for 1st hr; $0.85 sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Serene Centre",
+"category": "West",
+"wk1": "Daily: $2.51 for 1st hr, $2.18 for next sub. 30min or part thereof",
+"wk2": "Daily: $2.51 for 1st hr, $2.18 for next sub. 30min or part thereof",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "SJ Campus",
+"category": "West",
+"wk1": "7.00am-8pm: $0.70 per 30min",
+"wk2": "8pm-7.00am: $3 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am: $3 per entry"
+},
+{
+"carpark": "The Clementi Mall",
+"category": "West",
+"wk1": "Daily: $1.70 for 1st hr or part thereof; $0.85 for sub. \u00bd hr",
+"wk2": "Daily: $1.70 for 1st hr or part thereof; $0.85 for sub. \u00bd hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "The Metropolis",
+"category": "West",
+"wk1": "12.00am-6.00am: $2.50 for 1st hr, $1.25 for next sub. 30min or part thereof.",
+"wk2": "6.00pm-12.00am: $2.50 per entry",
+"sat": "6.00am-6.00pm: $1.00 per hr or part thereof; 6.00pm-12.00am: $2.50 per entry; 12.00am-6.00am: $2.50 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Mill",
+"category": "West",
+"wk1": "7.00am-12.00am: $1.53 for 1st hr; $0.76 sub. 30min",
+"wk2": "12.00am-7.00am next day: $3.82 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "The Star Vista",
+"category": "West",
+"wk1": "12.00am-5.59am: $2 per entry; 6.00am-11.59pm: $1.90 for 1st hr; $0.95 per sub 30min",
+"wk2": "12.00am-5.59am: $2 per entry; 6.00am-11.59pm: $1.90 for 1st hr; $0.95 per sub 30min",
+"sat": "Same as weekdays",
+"sun": "12.00am-5.59am: $2 per entry; 6.00am-11.59pm: $2.30 for 1st hr; $1.15 per sub 30min"
+},
+{
+"carpark": "Valley Point",
+"category": "West",
+"wk1": "Daily: $1.57 for 1st hr; $0.82 for sub. \u00bd hr",
+"wk2": "Daily: $1.57 for 1st hr; $0.82 for sub. \u00bd hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "West Coast Plaza",
+"category": "West",
+"wk1": "7.00am-6.00pm: $1.53 for the first 1 hour; $0.38 for sub. 15min",
+"wk2": "6.00pm-12.00am: $2.29 per entry",
+"sat": "6.00pm-7.00am: $2.45 per entry; 7.00am-6.00pm: $1.64 for the first 1 hour; $0.41 for sub. 15min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "West Mall",
+"category": "West",
+"wk1": "6.00am-4.59pm: $2.20 for 1st 2hrs or part thereof; $0.70 for sub. \u00bd hr or part thereof",
+"wk2": "5.00pm-6.00am: $2.95 per entry",
+"sat": "6.00am-4.59pm: $1.40 for 1st hr or part thereof; $0.70 for sub. \u00bd hr or part thereof; 5.00pm-6.00am: $2.95 per entry",
+"sun": "6.00am-6.00am next day: $2.95 per entry"
+},
+{
+"carpark": "Westgate",
+"category": "West",
+"wk1": "12.00am-6.00pm: $1.60 for 1st hr; $0.55 for sub. 15min",
+"wk2": "6.00pm-11.59pm: $3.25 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Woods Square",
+"category": "West",
+"wk1": "Daily: 12.00am-11.59pm: $1.31 for 1st hr; $0.65 for sub. 30min",
+"wk2": "Daily: 12.00am-11.59pm: $1.31 for 1st hr; $0.65 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Amara Hotel",
+"category": "Hotel",
+"wk1": "8.00am-4.59pm: $2.20 per 30 min",
+"wk2": "5.00pm-7.59am (next day) : $3.00 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am the following day: $3.00 per entry"
+},
+{
+"carpark": "Berjaya Hotel",
+"category": "Hotel",
+"wk1": "8.30am-5.00pm: $1.00 per 30min",
+"wk2": "5.00pm-10.00pm: $1.00 per hr; After 10.00pm: Free",
+"sat": "Same as weekdays",
+"sun": "8.30am-10.00pm: $1.00 per hr; 10.00pm-8.30pm: Free"
+},
+{
+"carpark": "Carlton Hotel",
+"category": "Hotel",
+"wk1": "7.00am-10.00pm: $3.50 for 1st hr; $1.50 for for sub. \u00bd hr or part thereof.",
+"wk2": "10.01pm-6.59am: $6.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Changi Village Hotel",
+"category": "Hotel",
+"wk1": "6.00am-5.00pm: $4.00 for 1st hr; $3.00 for sub. hr",
+"wk2": "Monday - Thursday 6.00pm-5.00am: $6.50 per entry Friday5.00pm-12.00am: $4.00 for 1st hr, $3.00 for sub. hr; 12.00am-5.00am: $6.50 per entry",
+"sat": "6.00am-6.00am next day: $4.00 for 1st hr, $3.00 for sub. hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Coliwoo Hotel Pasir Panjang",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $1.10 per hr",
+"wk2": "5.00pm-7.00am: $1.10 per hr (Capped at $3.03)",
+"sat": "",
+"sun": ""
+},
+{
+"carpark": "Concorde Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $2.14 for 1st hr; $1.39 for sub. 30min",
+"wk2": "After 6.00pm: $3.75 per entry",
+"sat": "Same as weekdays",
+"sun": "$3.75 per entry"
+},
+{
+"carpark": "Conrad Centennial Hotel",
+"category": "Hotel",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr (Millenia Singapore - Basement Carpark)",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Copthorne King's Hotel",
+"category": "Hotel",
+"wk1": "7.00am-12.00am: $4.00 for 1st hr; $1.50 for sub \u00bd hr",
+"wk2": "12.00am-7.00am (next day): $4 for 1st hr; $2 for sub \u00bd hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Elizabeth Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $4.00 for 1st hr; $2.00 for sub. 30min",
+"wk2": "After 6.00pm: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.00 per entry"
+},
+{
+"carpark": "Four Seasons Hotel",
+"category": "Hotel",
+"wk1": "6.00am-6.00pm: $6.00 for 1st hr; $3.00 for sub. 30min",
+"wk2": "After 6.00pm: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Fullerton Hotel",
+"category": "Hotel",
+"wk1": "7.01am-6.00pm: $1.30 per 10 min",
+"wk2": "6.01pm-8pm: $6.90 per entry. 8.01am-12am: $1.30 per 10 min. 12.01am-7.00am-$8 per entry",
+"sat": "7.01am-12am: $6.90 per entry; 12.01am-7.00am-$8 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Furama City Centre Singapore",
+"category": "Hotel",
+"wk1": "5.59am-6.00pm: $1.70 per 30min",
+"wk2": "6.00pm-5.59am the followng day: $3.21 per entry",
+"sat": "Same as weekdays",
+"sun": "5.59am-6.00pm: $3.21 per entry"
+},
+{
+"carpark": "Furama Riverfront Singapore",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $1.07 per \u00bd hr",
+"wk2": "5.00pm-7.00am the followng day: $6.42 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Genting Hotel Jurong",
+"category": "Hotel",
+"wk1": "Mon-Thus: $3.00 per hr or part thereof.",
+"wk2": "Mon-Thus: $3.00 per hr or part thereof.",
+"sat": "Fri-Sun: $4.00 per hr.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Goodwood Park Hotel",
+"category": "Hotel",
+"wk1": "8.00am-6.59pm: $5.05 for 1st hr; $2.53 for sub. 30min",
+"wk2": "6.00pm-8.00am: $6.06 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am: $6.06 per entry"
+},
+{
+"carpark": "Grand Copthorne Waterfront Hotel",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $3.75 for 1st hr; $2.14 for sub. hr",
+"wk2": "5.00pm-7.00am next day: $4.28 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am to 7.00am next day: $5.00 per entry"
+},
+{
+"carpark": "Grand Hyatt Singapore",
+"category": "Hotel",
+"wk1": "4.00am-5.59pm: $4.00 for 1st hr; $2.00 for next sub. 30min",
+"wk2": "6.00pm-3.59am: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Grand Mercure Roxy Hotel",
+"category": "Hotel",
+"wk1": "Daily: $1.60 per hr",
+"wk2": "Daily: $1.60 per hr",
+"sat": "Daily: $1.60 per hr",
+"sun": "Daily: $1.60 per hr"
+},
+{
+"carpark": "Grand Park City Hall Hotel",
+"category": "Hotel",
+"wk1": "8.00am-5.00pm: $3.28 for 1st hr; $1.55 for sub. 30 min",
+"wk2": "5.00pm-8.00am next day: $5.35 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Hilton Singapore Orchard",
+"category": "Hotel",
+"wk1": "6.01am-5.59pm: $3.80 for 1st hr; $2.50 for sub. 30 min",
+"wk2": "6.00pm-6.00am next day: $7.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holiday Inn Express Singapore",
+"category": "Hotel",
+"wk1": "7.00am-7.00am: $3.00 per 30min",
+"wk2": "7.00am-7.00am: $3.00 per 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holiday Inn Express Singapore Katong",
+"category": "Hotel",
+"wk1": "6.01am-10.00am: $0.50 for 1st hr, $0.25 per 15min; 10.01am-6.00pm: $1.00 for 1st hr; $0.32 for sub. 15min.",
+"wk2": "6.01pm-10.00pm: $2.00 for 1st hr, $0.50 per 15min; 10.01pm-6.00am: $2.80 per entry",
+"sat": "6.01am-10.00am: $0.60 for 1st hr, $0.45 per 15min; 10.01am-9.00pm: $2.50 for 1st hr, $0.60 per 15min. 9.01pm-6.00am: $2.80 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Holiday Inn Singapore Atrium",
+"category": "Hotel",
+"wk1": "7.00am-7.00pm: S$2.00 per hr",
+"wk2": "7.00am-7.00pm: S$2.00 per hr",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Holiday Inn Singapore Orchard City Centre",
+"category": "Hotel",
+"wk1": "12.00am-2.59pm: $4.00 per hr; 3.00pm-11.59pm: $1.80 per hr. Capped at $13.90/day",
+"wk2": "3.00pm-11.59pm: $1.80 per hr. Capped at $13.90/day",
+"sat": "12.00am-2.59pm: $4.00 per hr; 3.00pm-11.59pm: $1.80 per hr. Capped at $5.90/day",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Hotel Grand Pacific",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $1.50 per 30 min.",
+"wk2": "5.00pm-7.00am next day: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am to 7.00am next day: $4.00 per entry"
+},
+{
+"carpark": "Hotel Indigo Singapore Katong",
+"category": "Hotel",
+"wk1": "6.01am-10.00am: $0.50 for 1st hr, $0.25 per 15min; 10.01am-6.00pm: $1.00 for 1st hr; $0.32 for sub. 15min.",
+"wk2": "6.01pm-10.00pm: $2.00 for 1st hr, $0.50 per 15min; 10.01pm-6.00am: $2.80 per entry",
+"sat": "6.01am-10.00am: $0.60 for 1st hr, $0.45 per 15min; 10.01am-9.00pm: $2.50 for 1st hr, $0.60 per 15min. 9.01pm-6.00am: $2.80 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Ibis Singapore On Bencoolen Hotel",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $1.64 per 30min.",
+"wk2": "5.00pm-7.00am next day: $4.58 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Inter-continental Singapore Hotel",
+"category": "Hotel",
+"wk1": "12.00am-5.59pm: $2.60 for 1st hr; $0.43 for sub. 10min or part thereof",
+"wk2": "6.00pm-11.59pm:Mon-Thu: $3.30 per entry. Fri: $3.30 for 1st 2 hrs; $0.35 for sub. 10 min or part thereof",
+"sat": "12.00am-11.59pm:$3.30 for 1st 2 hrs; $0.35 for sub. 10 min or part thereof.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "InterContinental Singapore Robertson Quay",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $3.50 for 1st hr, $2.00 for next sub hr.",
+"wk2": "6.00pm-10.00pm: $5.00 per entry. 10.00pm-7.00am the following day: $2.00 for next sub 30 min.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "klapsons, The Boutique Hotel",
+"category": "Hotel",
+"wk1": "6.30am-6.30pm: $3 for 1st 3hr, $1.50 for next sub 30min",
+"wk2": "6.30pm-6.30am the following day - $4.00",
+"sat": "After 2pm - $4.00",
+"sun": "$4.00"
+},
+{
+"carpark": "Landmark Village Hotel",
+"category": "Hotel",
+"wk1": "8.00am-5.00pm:$2.35 for 1st hr $1.07 for sub 30min.",
+"wk2": "5.00pm-8.00am the following day: $2.68 per entry.",
+"sat": "Same as weekdays",
+"sun": "8.00am to 8.00am next day: $2.68 per entry."
+},
+{
+"carpark": "M Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $2.80 per 30min",
+"wk2": "6.00pm-7.00am next day: $5.80 per entry",
+"sat": "7.00am-1.00pm: $2.80 per 30min; after 1.00pm-7.00am next day: $5.80 per entry",
+"sun": "7.00am-7.00am next day: $5.80 per entry"
+},
+{
+"carpark": "Mandarin Oriental Hotel",
+"category": "Hotel",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Bay Sands",
+"category": "Hotel",
+"wk1": "$14 for 1st hr, $1.50 for every sub \u00bd hr. Max charge: $32 per 24 hours",
+"wk2": "$14 for 1st hr, $1.50 for every sub \u00bd hr. Max charge: $32 per 24 hours",
+"sat": "Same as weekdays",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Marina Mandarin Hotel",
+"category": "Hotel",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Novotel Clarke Quay",
+"category": "Hotel",
+"wk1": "7.00am-5.00pm: $1.07 per hr",
+"wk2": "5.00pm-7.00am: $3.21 per entry",
+"sat": "7.00am-1pm: $1.07 per hr; 1pm-7.00am next day: $3.21 per entry",
+"sun": "$3.21 per entry"
+},
+{
+"carpark": "Oasia Hotel Novena",
+"category": "Hotel",
+"wk1": "6.00am-6.00pm: $2.50 for 1st hr, $1.20 for sub 30min or part thereof.",
+"wk2": "6.00pm-6.00am the following day: $2.50 per entry",
+"sat": "Same as weekdays",
+"sun": "6am to 6am the following day :$3.00/entry"
+},
+{
+"carpark": "One Fullerton",
+"category": "Hotel",
+"wk1": "7.01am-6.00pm: $1.30 per 10 min",
+"wk2": "6.01pm-8.00pm: $6.90 per entry. 8.01pm-12.00am: $1.30 per 10min. 12.01am-7.00am: $8 per entry",
+"sat": "7.01am-12.00am: $6.90 per entry; 12.01am-7.00am-$8 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Orchard Grand Court Hotel",
+"category": "Hotel",
+"wk1": "7.00am-5.59pm:$3.00 for 1st hr; $1.50 for next sub. 30min",
+"wk2": "6.00pm-6.59am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-7.00am the following day: $4.00 per entry"
+},
+{
+"carpark": "Orchard Hotel Singapore",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $3.50 for 1st hr; $1.50 for sub. 30min",
+"wk2": "After 6.00pm: $5.50 per entry",
+"sat": "Same as weekdays",
+"sun": "$5.50 per entry"
+},
+{
+"carpark": "Orchard Rendezvous Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $5.00 for 1st hr; $1.50 for sub. 30min",
+"wk2": "6.00pm to 7.00am the following day: $5.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Pan Pacific Hotel",
+"category": "Hotel",
+"wk1": "Mon-Thu: 7.00am-5.00pm: $3.27 for 1st 2hrs; $1.64 per \u00bd hr for sub. \u00bd hr (Car Park at Marina Square)",
+"wk2": "Mon-Thu: 5.00pm-11.00pm: $2.25 per entry; 11.00pm-7.00am: $1.12 per \u00bd hr",
+"sat": "Fri/Sat-Sun/PH: 7.00am-2.00am :$2.44 for 1st 2 hrs; $1.22 per hr for sub. 2hrs; $1.43 per \u00bd hr for sub. \u00bd hr after 4 hrs of parking. 2.00am-7.00am: $1.12 per \u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Pan Pacific Orchard",
+"category": "Hotel",
+"wk1": "$6.00 for 1st hr; $3.00 for sub. 30min",
+"wk2": "$6.00 for 1st hr; $3.00 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Parkroyal On Beach Road",
+"category": "Hotel",
+"wk1": "7.00am-4.59pm: Multi Storey Carpark - $2.50 for 1st hr; $1.50 for sub. 30min. Hotel Driveway - $6.00 for 1st hr; $2.00 for sub. 30min.",
+"wk2": "5.00pm-6.59am the followng day: Multi Storey Carpark - $2.50 per entry. Hotel Driveway - $6.00 per entry.",
+"sat": "7am-12.59pm: Multi-Storey Carpark-$2.50 for 1st hr; $1.50 for sub. 30min. Hotel Driveway-$6 for 1st hr; $2 for sub. 30min. 1pm-7am: Multi-Storey Carpark-$2.50 per entry; Hotel Driveway-$6 per entry.",
+"sun": "Multi-Storey Carpark - $2.50 per entry. Hotel Driveway - $6.00 per entry."
+},
+{
+"carpark": "PARKROYAL On Kitchener Road",
+"category": "Hotel",
+"wk1": "6.00am-5.59pm: $2.00 for 1st hr; $0.80 for sub 30min and part thereof.",
+"wk2": "6.00pm-5.59am: $3.00 per entry.",
+"sat": "Same as weekdays",
+"sun": "6.00am-5.59pm (next day): $3.50 per entry"
+},
+{
+"carpark": "PARKROYAL On Pickering",
+"category": "Hotel",
+"wk1": "8.00am-5.00pm: $5.00 for 1st hr; $2.50 for sub. 30min.",
+"wk2": "5.00pm-8.00am the following day: $5.00 for 1st hr; $2.50 for sub. 30min.",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Peninsula Excelsior Hotel",
+"category": "Hotel",
+"wk1": "6.00am-5.59pm: $3.50 for 1st hr; $2.00 for sub 30min",
+"wk2": "6.00pm-5.59am next day: $6.00 per entry",
+"sat": "6.00am-5.59pm: $4.00 for 1st hr; $2.50 for sub 30min. 6.00pm-5.59am next day: $6.00 per entry",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Pullman Singapore Orchard",
+"category": "Hotel",
+"wk1": "6.00am-5.59pm: $2.50 for 1st hr; $1.60 per 30min.",
+"wk2": "6.00pm-10.59pm:$2.80 for 1st hr; $1.90 per 30min; 11.00pm-5.59am: $5.00 per entry.",
+"sat": "6.00am-10.59pm:$2.80 for 1st hr; $1.90 per 30min; 11.00pm-5.59am: $5.00 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Raffles Hotel",
+"category": "Hotel",
+"wk1": "6.00am-10.59pm: $5 per 1st hr; $2 for sub. 30min",
+"wk2": "11.00pm-5.59am: $4 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Ramada by Wyndham Singapore",
+"category": "Hotel",
+"wk1": "6.00am-6.00pm: $2.20 for 1st hr; $1.10 for sub. 30min (Zhongshan Mall)",
+"wk2": "After 6.00pm: $3.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Regent Hotel",
+"category": "Hotel",
+"wk1": "Basement Parking: 7.00am-6.00pm: $5.00 for 1st hr; $2.50 for sub. 30min Cuscaden Parking: 7.00am-6.00pm: $7.00 for 1st hr; $3.50 for sub. 30min",
+"wk2": "Basement Parking: 6.00pm to 6.59am: $6.00 per entry Cuscaden Parking: 6.00pm to 6.59am:$7.00 for 1st hr; $3.50 for sub. 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "RELC International Hotel",
+"category": "Hotel",
+"wk1": "7.00am-4.59pm: $4.08 for 1st hr; $3.06 sub. hr.",
+"wk2": "5.00pm-6.59am: $4.59 per entry",
+"sat": "Same as weekdays",
+"sun": "7.00am-6.59am next day: $4.59 per entry"
+},
+{
+"carpark": "Rendezvous Hotel",
+"category": "Hotel",
+"wk1": "7.00am-7.00am the following day: $3.70 for 1st hr; $1.90 for sub.30min",
+"wk2": "7.00am-7.00am the following day: $3.70 for 1st hr; $1.90 for sub.30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Royal Plaza On Scotts",
+"category": "Hotel",
+"wk1": "8.00am-6.00pm: $4.80 for 1st hr; $1.80 for sub. 30min",
+"wk2": "Aft 6.00pm: $5.80/entry",
+"sat": "Same as weekdays",
+"sun": "$5.80/entry"
+},
+{
+"carpark": "Shangri-la Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $6.00 for 1st hr; $2.00 for sub. 30min",
+"wk2": "6.00pm-7.00am next day: $8.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sheraton Towers Hotel",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $4.00 for 1st hr; $2.00 for next sub. 30min",
+"wk2": "After 6.00pm: $6.00 per entry",
+"sat": "Same as weekdays",
+"sun": "$6.00 per entry"
+},
+{
+"carpark": "Singapore Marriott Tang Plaza Hotel",
+"category": "Hotel",
+"wk1": "6.00am-6.00pm: $3.00 for 1st hr; $0.05 per min",
+"wk2": "6.00pm-6.00am the following day: $3.00 for 1st hr; $0.05 per min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Swissotel Merchant Court Hotel",
+"category": "Hotel",
+"wk1": "8.00am-5.00pm: $4.50 for 1st hr; $1.50 for next sub 30min",
+"wk2": "5.00pm-8.00am the following day: $4.50 for 1st hr; $1.50 for next sub 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Swissotel The Stamford Hotel",
+"category": "Hotel",
+"wk1": "8.00am-6.00pm: $2.20 for 1st hr; $0.55 for sub. 15min",
+"wk2": "After 6.00pm-8.00am next day: $3.00 per entry",
+"sat": "8.00am-8.00am next day: $2.20 for 1st 2hr, $0.40 for sub. 15min",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "The Ritz-Carlton Millenia Singapore",
+"category": "Hotel",
+"wk1": "7.00am-5.59pm: $3.90 for 1st hr; $1.95 per sub.\u00bd hr (Millenia Singapore - Basement Carpark)",
+"wk2": "6.00pm-7.00am: $3 per entry. Mon-Thurs (Overnight Parking): 12am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sat": "7.00am-1.59am: $2.80 for 1st 2hrs; $1.40 per sub.\u00bd hr. Fri/Sat-Sun/PH (Overnight Parking): 2am-6.59am: $3.90 for 1st hr; $1.95 per sub.\u00bd hr",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Village Hotel Katong",
+"category": "Hotel",
+"wk1": "8.00am-5.59pm: $1.64 for 1st hr; $0.41 for sub. 15min",
+"wk2": "6.00pm-12.00am: $2.45 per entry",
+"sat": "8.00am-5.59pm: $1.64 for 1st hr; $0.41 for sub. 15min. 6.00pm-12.00am: $2.45 per entry.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "York Hotel",
+"category": "Hotel",
+"wk1": "8.00am-7.59pm: $3.37 for 1st hr; $1.70 for sub. 30min",
+"wk2": "8.00pm-7.59am (next day): $4.49 per entry",
+"sat": "Same as weekdays",
+"sun": "8.00am-7.59am (next day): $4.49 per entry"
+},
+{
+"carpark": "Yotel Singapore (shared carpark with International Building)",
+"category": "Hotel",
+"wk1": "7.00am-6.00pm: $3.00 for 1st hr or part thereof.; $1.50 for sub. 30min or part thereof.",
+"wk2": "6.00pm-7.00am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Bird Paradise (Formerly Jurong Bird Park)",
+"category": "Attraction",
+"wk1": "7.00am-7.00pm: $3 for 1st hour; sub. $2/hour (capped at $10/entry)",
+"wk2": "7.00am-7.00pm: $3 for 1st hour; sub. $2/hour (capped at $10/entry)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Changi Chapel and Museum",
+"category": "Attraction",
+"wk1": "Daily (6.00am-5.59pm): $1.20 per hr (or part thereof, capped at $12 per day)",
+"wk2": "6.00pm onwards: $3 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Children's Museum Singapore (formerly Singapore Philatelic Museum)",
+"category": "Attraction",
+"wk1": "Nearby Parking Spaces: Peranakan Museum, Grand Park City Hall, Capitol Piazza, Peninsula Excelsior Hotel, Funan.",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Chinatown Heritage Centre",
+"category": "Attraction",
+"wk1": "Street Parking is available along Mosque Street and Temple Street. Alternatively, you can park at Chinatown Point or Hong Lim Complex, both within walking distance of the Centre.",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Haw Par Villa",
+"category": "Attraction",
+"wk1": "Parking is available at ORTO (27 West Coast Highway, Singapore 117 867)",
+"wk2": "Parking is available at ORTO (27 West Coast Highway, Singapore 117 867)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Hay Dairies Goat Farm",
+"category": "Attraction",
+"wk1": "Daily free: 7.00am-7.00pm (Sungei Buloh Wetland Reserve Neo Tiew Crescent Entrance carpark)",
+"wk2": "Daily free: 7.00am-7.00pm (Sungei Buloh Wetland Reserve Neo Tiew Crescent Entrance carpark)",
+"sat": "Same as weekdays",
+"sun": ""
+},
+{
+"carpark": "Labrador Secret Tunnel (Labrador Park)",
+"category": "Attraction",
+"wk1": "Free daily",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Memories at Old Ford Factory",
+"category": "Attraction",
+"wk1": "Free daily",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "National Museum of Singapore",
+"category": "Attraction",
+"wk1": "Car park is currently closed - Alternate parking facilities are available at Singapore Management University, the Lazada One building, Fort Canning Park and YMCA.",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Reflections at Bukit Chandu",
+"category": "Attraction",
+"wk1": "Free parking is available at the nearest public carpark at Carpark \u2018C\u2019 of Kent Ridge Park",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Resorts World Sentosa (RWS)",
+"category": "Attraction",
+"wk1": "Monday to Thursday (excluding PH): 12.00am-11:59pm: $6.50 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $13.10 per day.",
+"wk2": "Monday to Thursday (excluding PH): 12.00am-11:59pm: $6.50 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $13.10 per day.",
+"sat": "Friday to Sunday and Public Holiday: 12.00am-11:59pm: $9.70 for 1st hr; $1.10 for \u00bd hr or part thereof. Capped at $16.30 per day.",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Sentosa (Beach and Imbiah car park)",
+"category": "Attraction",
+"wk1": "7.00am - 5.00pm: $2.20 per hr based on per-15 minute charging or part thereof. *Fees will be capped at $10.00 per day",
+"wk2": "5.01pm - 6.59am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sentosa (Tanjong & Palawan car park)",
+"category": "Attraction",
+"wk1": "7.00am - 5.00pm: $2.20 per hr based on per-15 minute charging or part thereof. *Fees will be capped at $10.00 per day",
+"wk2": "5.01pm - 6.59am: $4.00 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Art Museum",
+"category": "Attraction",
+"wk1": "Parking is available at: 39 Tanjong Pagar Distripark. 7:00am-04:59pm: $2 per hour or part thereof",
+"wk2": "5:00pm-6:59pm: $2.50 per entry",
+"sat": "7:00am-12:59pm: $2 per hour or part thereof; 1:00pm-6:59am: $2.50 per entry",
+"sun": "$2.50 per entry"
+},
+{
+"carpark": "Singapore Botanic Gardens",
+"category": "Attraction",
+"wk1": "7.00am-10.30pm: $0.02 per min",
+"wk2": "7.00pm-10.30pm: $2 maximum; No overnight parking is allowed",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore City Gallery (URA Centre)",
+"category": "Attraction",
+"wk1": "6.00am-6.00pm: $1.40 per 30min; Public parking is also available at the Erskine Road Off-Street Carpark next to Maxwell Road Food Centre.",
+"wk2": "6.00pm-6.00am: $0.70 per 30min",
+"sat": "Same as weekdays",
+"sun": "6.00am-6.00am: $0.70 per 30min"
+},
+{
+"carpark": "Singapore Flyer",
+"category": "Attraction",
+"wk1": "9.00am-10.59pm: $2.50 per hour or part thereof",
+"wk2": "11pm - 8.59am: $2.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Mint Coin Gallery",
+"category": "Attraction",
+"wk1": "Parking is available at many shopping malls and buildings within a few min\u2019 walk away: 9 Penang Road, Plaza Singapura, The Cathay, Singapore Shopping Centre, and Haw Par Centre.",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "Singapore Science Centre/ Singapore Discovery Centre/ Snow City",
+"category": "Attraction",
+"wk1": "Daily: $0.72 per 30min",
+"wk2": "Daily: $0.72 per 30min",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Singapore Turf Club (STC) (Carpark will close on 1 Sep 2026)",
+"category": "Attraction",
+"wk1": "9.00am-11.00pm: $3 per entry",
+"wk2": "9.00am-11.00pm: $3 per entry",
+"sat": "9.00am-11.00pm: $6 per entry",
+"sun": "Same as Saturday"
+},
+{
+"carpark": "Singapore Zoo/Night Safari",
+"category": "Attraction",
+"wk1": "7.00am-7.00pm : $3 for 1st hour; sub. $2/hour (capped at $10/entry)",
+"wk2": "7.00am-7.00pm : $3 for 1st hour; sub. $2/hour (capped at $10/entry)",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "Sungei Buloh Wetland Reserve",
+"category": "Attraction",
+"wk1": "Daily free: 7.00am-7.00pm",
+"wk2": "Daily free: 7.00am-7.00pm",
+"sat": "Same as weekdays",
+"sun": "Same as weekdays"
+},
+{
+"carpark": "The Arts House (Park at New Parliament House)",
+"category": "Attraction",
+"wk1": "The Arts House does not offer public parking facilities, but paid parking is available at nearby carparks including: Parliament House, The Adelphi, National Gallery Singapore, The Fullerton Hotel",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+},
+{
+"carpark": "The Battle Box (Park at Fort Canning)",
+"category": "Attraction",
+"wk1": "HDB / URA parking rates",
+"wk2": "-",
+"sat": "-",
+"sun": "-"
+}
+]
