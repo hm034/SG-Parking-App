@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SG Carpark Finder</title>
+<meta name="description" content="Find the best HDB carpark near where you're going in Singapore: live lots, estimated cost, distance.">
+<meta name="theme-color" content="#0a4aa6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Carparks">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool, glanced at in a car
+   IDEA Singapore carpark signage: the blue P board and the green/red lots display at the gantry
+   PICTURE the best carpark as a big lots board: lots count, price, walk
+   COLOUR sign blue #0a4aa6 ground band, white, LED green for lots, red for full
+   TYPE Overpass (highway lettering) throughout
+   LAYOUT phone first: blue band with search, best board, then the list */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fa,#0b1220);--card:light-dark(#fff,#141d30);--ink:light-dark(#0d1626,#e8edf6);--mute:light-dark(#5a6577,#9aa6ba);--line:light-dark(#dfe4ec,#24304a);--blue:#0a4aa6;--blue2:#083b85;--ok:light-dark(#0f8a43,#3ddc84);--low:light-dark(#b86e00,#ffb547);--full:light-dark(#c62828,#ff6b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 Overpass,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--blue);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.p{width:34px;height:34px;border:2.5px solid #fff;border-radius:7px;display:grid;place-items:center;font-weight:800;font-size:22px;line-height:1;padding-top:3px}
+h1{font-size:22px;font-weight:800;margin:0;letter-spacing:-.01em}
+form{display:grid;gap:10px}
+.row{display:flex;gap:8px}
+input,select,button{font:inherit;font-size:16px}
+#q{flex:1;padding:12px 14px;border-radius:10px;border:0;background:#fff;color:#0d1626}
+button{cursor:pointer;border-radius:10px;border:0;padding:12px 14px;font-weight:600}
+.go{background:#fff;color:var(--blue)}
+.me{background:var(--blue2);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+.opts{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;align-items:end}
+label{font-size:13px;opacity:.9;display:grid;gap:4px}
+.dur{display:flex;align-items:center;gap:10px;background:var(--blue2);border-radius:10px;padding:8px 12px}
+.dur input{flex:1;accent-color:#fff}
+.dur b{white-space:nowrap;min-width:4.2em;text-align:right}
+#at{padding:10px;border-radius:10px;border:0;background:var(--blue2);color:#fff;width:100%}
+#picks{display:grid;gap:6px}
+#picks button{background:rgba(255,255,255,.12);color:#fff;text-align:left;font-weight:400;font-size:14px;padding:10px 12px}
+main{padding-block:16px 40px}
+.status{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:12px}
+.status button{background:none;color:var(--blue);padding:6px 0;font-size:13px}
+:root[data-theme=dark] .status button{color:#8ab4ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .status button{color:#8ab4ff}}
+.board{background:#0d1626;color:#fff;border-radius:16px;padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;border:3px solid #26324a;margin-bottom:18px}
+.board .tag{grid-column:1/-1;font-size:13px;color:#9fb3d1}
+.board .lots{font-size:64px;font-weight:800;line-height:.95;color:#3ddc84;font-variant-numeric:tabular-nums;text-shadow:0 0 18px rgba(61,220,132,.35);grid-row:span 3;align-self:center}
+.board .lots small{display:block;font-size:13px;font-weight:600;text-shadow:none;color:#9fb3d1;margin-top:4px}
+.board .lots.low{color:#ffb547}
+.board h2{font-size:19px;margin:6px 0 0;line-height:1.2}
+.board .meta{color:#c9d5e8;font-size:15px}
+.board .why{grid-column:1/-1;font-size:13px;color:#9fb3d1;margin-top:6px}
+.board a{grid-column:1/-1;justify-self:start;margin-top:8px;background:var(--blue);color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:600}
+.sort{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.sort button{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:8px 12px;font-size:14px}
+.sort button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+li .nm{font-weight:600;line-height:1.25}
+li .cost{font-weight:800;font-size:18px;white-space:nowrap;text-align:right}
+li .sub{font-size:14px;color:var(--mute)}
+li .lt{font-size:14px;white-space:nowrap;text-align:right;font-weight:600}
+.ok{color:var(--ok)}.low{color:var(--low)}.full{color:var(--full)}
+.bar{grid-column:1/-1;height:4px;background:var(--line);border-radius:2px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok)}
+.flags{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:4px}
+.flags a{color:inherit}
+.empty{color:var(--mute);text-align:center;padding:30px 10px}
+footer{font-size:13px;color:var(--mute);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 24px)}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><div class="p" aria-hidden="true">P</div><h1>Carpark Finder</h1></div>
+  <form id="f">
+    <div class="row">
+      <input id="q" type="search" placeholder="Where to? e.g. Tiong Bahru Market" autocomplete="off" aria-label="Destination">
+      <button class="go" type="submit">Go</button>
+    </div>
+    <div id="picks"></div>
+    <div class="opts">
+      <label>Staying for
+        <span class="dur"><input id="dur" type="range" min="0.5" max="12" step="0.5" value="2" aria-label="Hours"><b id="durv">2 h</b></span>
+      </label>
+      <label>Arriving
+        <input id="at" type="datetime-local">
+      </label>
+    </div>
+    <button class="me" type="button" id="me">Use my current location</button>
+  </form>
+</div></header>
+<main class="wrap">
+  <div class="status"><span id="st">Loading live lots…</span><button type="button" id="rf">Refresh</button></div>
+  <div id="best"></div>
+  <div class="sort" role="group" aria-label="Sort by" id="sort">
+    <button type="button" data-k="score" aria-pressed="true">Best</button>
+    <button type="button" data-k="dist" aria-pressed="false">Nearest</button>
+    <button type="button" data-k="cost" aria-pressed="false">Cheapest</button>
+    <button type="button" data-k="lots" aria-pressed="false">Most lots</button>
+  </div>
+  <ol id="list"><li class="empty" style="display:block">Search a destination or use your location.</li></ol>
+</main>
+<footer class="wrap">
+  <p>Live lots: HDB carpark availability via data.gov.sg, updated about every minute. Covers HDB carparks only (about 2,000), not malls or URA lots.</p>
+  <p>Costs are estimates from HDB's published car rates: $0.60 per 30 min, $1.20 per 30 min in Central Area carparks (Mon to Sat, 7am to 5pm), first 15 min free, night capped at $5, day capped at $12 ($20 Central), free on Sundays where the carpark offers it. Public holidays are not accounted for. Check the signboard.</p>
+  <p>Place search © OpenStreetMap contributors.</p>
+</footer>
+<script type="module">
+import { estCost, CENTRAL } from './cost.js';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+let carparks = [], lots = {}, lotsAt = null, dest = null, sortKey = 'score';
+
+const pad = n => String(n).padStart(2, '0');
+const localInput = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+$('#at').value = localInput(new Date());
+const durLabel = h => h < 1 ? `${h * 60} min` : `${h} h`;
+$('#dur').oninput = () => { $('#durv').textContent = durLabel(+$('#dur').value); render(); };
+$('#at').onchange = render;
+
+function km(a, b) {
+  const R = 6371, r = Math.PI / 180, dLa = (b.lat - a.lat) * r, dLo = (b.lng - a.lng) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLo / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+async function loadCarparks() {
+  carparks = (await (await fetch('carparks.json')).json()).map(([no, addr, lat, lng, st, free, night, gantry, type]) => ({ no, addr, lat, lng, st, free, night, gantry, type }));
+}
+async function loadLots() {
+  $('#st').textContent = 'Loading live lots…';
+  try {
+    const r = await fetch('https://api.data.gov.sg/v1/transport/carpark-availability');
+    if (!r.ok) throw new Error(r.status);
+    const item = (await r.json()).items[0];
+    lots = {};
+    for (const c of item.carpark_data) {
+      const car = c.carpark_info.find(i => i.lot_type === 'C');
+      if (car) lots[c.carpark_number] = { avail: +car.lots_available, total: +car.total_lots, at: c.update_datetime };
+    }
+    lotsAt = new Date(item.timestamp);
+    $('#st').textContent = `Live lots as of ${lotsAt.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+  } catch (e) {
+    $('#st').textContent = 'Could not load live lots. Showing cost and distance only.';
+  }
+  render();
+}
+
+function candidates() {
+  if (!dest) return [];
+  const start = new Date($('#at').value || Date.now()), min = +$('#dur').value * 60;
+  const endM = start.getHours() * 60 + start.getMinutes() + min;
+  let near = carparks.map(c => ({ ...c, dist: km(dest, c) })).sort((a, b) => a.dist - b.dist);
+  let pool = near.filter(c => c.dist <= 0.6);
+  if (pool.filter(c => lots[c.no]?.avail > 0).length < 3) pool = near.filter(c => c.dist <= 1.2);
+  if (pool.length < 3) pool = near.slice(0, 8);
+  pool = pool.slice(0, 30).map(c => {
+    const l = lots[c.no], notes = [];
+    if (c.st === 'NO') notes.push('Season parking only');
+    else if (c.st !== 'WHOLE DAY' && (start.getHours() * 60 + start.getMinutes() < 420 || endM > (c.st === '7AM-7PM' ? 19 * 60 : 22 * 60 + 30))) notes.push(`Short-term ${c.st.toLowerCase()} only`);
+    return { ...c, cost: estCost(c, start, min), avail: l ? l.avail : null, total: l ? l.total : null, notes };
+  });
+  const maxD = Math.max(...pool.map(c => c.dist), 0.1), maxC = Math.max(...pool.map(c => c.cost), 0.01);
+  for (const c of pool) {
+    const a = c.avail == null ? 0.6 : c.avail <= 0 ? 1 : Math.max(0, 1 - c.avail / 40);
+    // lower is better: walking distance matters most, then price, then how many lots are left
+    c.score = 0.45 * c.dist / maxD + 0.35 * c.cost / maxC + 0.2 * a + (c.notes.length ? 1 : 0) + (c.avail === 0 ? 1 : 0);
+  }
+  return pool;
+}
+
+const walk = d => `${d < 1 ? Math.round(d * 1000 / 10) * 10 + ' m' : d.toFixed(1) + ' km'} · ${Math.max(1, Math.round(d * 1000 / 80))} min walk`;
+const money = n => n === 0 ? 'Free' : `$${n.toFixed(2)}`;
+const lotCls = c => c.avail == null ? '' : c.avail === 0 ? 'full' : c.avail < 10 ? 'low' : 'ok';
+const maps = c => `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}&travelmode=driving`;
+
+function flags(c) {
+  const f = [];
+  if (CENTRAL.has(c.no)) f.push('Central Area rate');
+  if (c.free !== 'NO') f.push(c.free.includes('1PM') ? 'Free Sun/PH from 1pm' : 'Free Sun/PH 7am–10:30pm');
+  if (+c.gantry) f.push(`Height ${c.gantry} m`);
+  f.push(c.type);
+  return [...c.notes, ...f];
+}
+
+function render() {
+  const pool = candidates();
+  if (!dest) return;
+  const best = pool.filter(c => !c.notes.length && c.avail !== 0).sort((a, b) => a.score - b.score)[0];
+  $('#best').innerHTML = best ? `<section class="board" aria-label="Best carpark">
+    <div class="tag">Best pick near ${esc(dest.name)}${best.dist > 0.6 ? '. No HDB carpark is close, so check mall parking too.' : ''}</div>
+    <div class="lots ${best.avail != null && best.avail < 10 ? 'low' : ''}">${best.avail ?? '–'}<small>${best.avail == null ? 'no live data' : 'lots free'}</small></div>
+    <h2>${esc(best.addr)}</h2>
+    <div class="meta">${walk(best.dist)}</div>
+    <div class="meta"><b>${money(best.cost)}</b> est. for ${durLabel(+$('#dur').value)}</div>
+    <div class="why">${esc(flags(best).join(' · '))}</div>
+    <a href="${maps(best)}" target="_blank" rel="noopener">Directions</a></section>` : '';
+  const dir = { score: 1, dist: 1, cost: 1, lots: -1 }[sortKey], key = sortKey === 'lots' ? 'avail' : sortKey;
+  pool.sort((a, b) => dir * ((a[key] ?? -1) - (b[key] ?? -1)) || a.dist - b.dist);
+  $('#list').innerHTML = pool.length ? pool.map(c => `<li>
+    <span class="nm">${esc(c.addr)}</span><span class="cost">${money(c.cost)}</span>
+    <span class="sub">${walk(c.dist)}</span><span class="lt ${lotCls(c)}">${c.avail == null ? 'No live data' : c.avail === 0 ? 'Full' : `${c.avail} / ${c.total} lots`}</span>
+    ${c.total ? `<span class="bar"><i style="width:${Math.min(100, 100 * c.avail / c.total)}%;background:var(--${lotCls(c)})"></i></span>` : ''}
+    <span class="flags">${esc(flags(c).join(' · '))} · <a href="${maps(c)}" target="_blank" rel="noopener">Directions</a></span></li>`).join('')
+    : '<li class="empty" style="display:block">No HDB carparks found nearby.</li>';
+}
+
+function setDest(d) { dest = d; store.set('dest', d); $('#picks').innerHTML = ''; render(); }
+
+$('#f').onsubmit = async e => {
+  e.preventDefault();
+  const q = $('#q').value.trim();
+  if (!q) return;
+  $('#picks').innerHTML = '<button type="button" disabled>Searching…</button>';
+  try {
+    // Postal codes and place names via OpenStreetMap Nominatim (no key; light personal use only)
+    const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=sg&limit=5&q=${encodeURIComponent(q)}`);
+    const res = await r.json();
+    if (!res.length) { $('#picks').innerHTML = '<button type="button" disabled>No match. Try a postal code or building name.</button>'; return; }
+    const opts = res.map(x => ({ name: x.name || x.display_name.split(',')[0], full: x.display_name, lat: +x.lat, lng: +x.lon }));
+    if (opts.length === 1) return setDest(opts[0]);
+    $('#picks').innerHTML = opts.map((o, i) => `<button type="button" data-i="${i}">${esc(o.full)}</button>`).join('');
+    $('#picks').onclick = ev => { const i = ev.target.closest('button')?.dataset.i; if (i != null) { $('#q').value = opts[i].name; setDest(opts[i]); } };
+  } catch { $('#picks').innerHTML = '<button type="button" disabled>Search failed. Check your connection.</button>'; }
+};
+
+$('#me').onclick = () => {
+  if (!navigator.geolocation) return ($('#st').textContent = 'Location not available on this device.');
+  $('#me').textContent = 'Finding you…';
+  navigator.geolocation.getCurrentPosition(p => {
+    $('#me').textContent = 'Use my current location'; $('#q').value = '';
+    setDest({ name: 'you', lat: p.coords.latitude, lng: p.coords.longitude });
+  }, () => { $('#me').textContent = 'Use my current location'; $('#st').textContent = 'Location permission was denied.'; }, { enableHighAccuracy: true, timeout: 15000 });
+};
+
+$('#sort').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  sortKey = b.dataset.k;
+  for (const x of $('#sort').children) x.setAttribute('aria-pressed', x === b);
+  render();
+};
+$('#rf').onclick = loadLots;
+setInterval(() => { if (!document.hidden) loadLots(); }, 120000);
+
+const saved = store.get('dest');
+if (saved) { dest = saved; if (saved.name !== 'you') $('#q').value = saved.name; }
+await loadCarparks();
+render();
+loadLots();
+</script>
+</body>
+</html>
