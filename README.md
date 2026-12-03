@@ -7,6 +7,7 @@ Phone web app: pick a destination (or your location) in Singapore, see nearby HD
 - Costs: `cost.js`, estimates from HDB's published car rates; `node cost.test.mjs` checks them.
 - Mall, hotel, office and attraction rates (no live lots): LTA OneMotoring "Parking Rates" pages (updated April 2026; saved in `tools/onemotoring_rates.json`), located with OpenStreetMap (`tools/geo_cache.json`), built by `tools/build_others.py` into `others.json`. `rates.js` turns the rate text into a rough cost; `node rates.test.mjs` checks it.
 - URA carparks (no live lots): data.gov.sg URA parking places, same build script.
-- Place search: OpenStreetMap Nominatim.
+- Free parking spots: `tools/free_places.json`, collected from thesmartlocal.com and motorist.sg free-parking guides, located with `tools/geocode_free.py`.
+- Place search: OpenStreetMap Nominatim (Search button) and Photon (suggestions as you type), plus the app's own carpark names.
 
 Static files only; served by GitHub Pages (Settings > Pages > Deploy from branch `main`, folder `/`). On iPhone, open in Safari, Share, Add to Home Screen.

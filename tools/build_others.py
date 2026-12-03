@@ -41,5 +41,25 @@ for f in ura:
     lo, la = f['geometry']['coordinates'][:2]
     out.append({'k': 'ura', 'no': 'U' + p['PP_CODE'], 'addr': p['PARKING_PL'].title(), 'lat': round(la, 6), 'lng': round(lo, 6),
                 'type': 'URA carpark', 'lotsTotal': p['NO_CAR'], 'central': central(la, lo)})
+# Free parking from web guides (tools/free_places.json, located into tools/free_geo.json by geocode_free.py).
+# A free spot that is a mall we already list becomes a note on that mall; others are their own "free" entries.
+import math, os
+here = os.path.dirname(os.path.abspath(__file__))
+free = json.load(open(os.path.join(here, 'free_places.json')))
+fgeo = json.load(open(os.path.join(here, 'free_geo.json')))
+dist = lambda a, b: math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111)
+key = lambda n: re.sub(r'[^a-z0-9]', '', n.lower().split('(')[0])
+for f in free:
+    g = fgeo.get(f['name'])
+    if not g or not inside_sg(g[0], g[1]):
+        continue
+    mall = next((o for o in out if o['k'] == 'mall' and dist((o['lat'], o['lng']), g) < 0.4
+                 and (key(o['addr'])[:6] == key(f['name'])[:6])), None)
+    if mall:
+        mall['freeNote'] = f['free']
+        continue
+    all_day = bool(re.search(r'daily,? (24 hours|all day)', f['free'], re.I)) and not re.search(r'spend|purchase|member|visitor', f['free'], re.I)
+    out.append({'k': 'free', 'no': 'F%d' % len(out), 'addr': f['name'], 'lat': round(g[0], 6), 'lng': round(g[1], 6),
+                'type': 'Free parking', 'free': f['free'], 'src': f['src'], 'allDay': all_day})
 json.dump(out, sys.stdout, separators=(',', ':'))
-print(f"{sum(o['k'] == 'mall' for o in out)} malls, {sum(o['k'] == 'ura' for o in out)} URA", file=sys.stderr)
+print(f"{sum(o['k'] == 'mall' for o in out)} malls ({sum('freeNote' in o for o in out)} with free periods), {sum(o['k'] == 'ura' for o in out)} URA, {sum(o['k'] == 'free' for o in out)} free spots", file=sys.stderr)

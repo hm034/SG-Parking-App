@@ -1,0 +1,304 @@
+{
+"Clarke Quay": [
+1.2903765,
+103.8470691,
+"3E, River Valley Road, Fort Canning, Museum, Central Region, Singapore, 179024, Singapore"
+],
+"Dempsey Hill": [
+1.303444,
+103.8093608,
+"8D, Dempsey Road, Ridout, Tanglin, Central Region, Singapore, 249672, Singapore"
+],
+"ITE College Central": [
+1.3779195,
+103.8566089,
+"567720, Ang Mo Kio, North-east Region, Singapore"
+],
+"Aperia Mall": [
+1.3103009,
+103.8640297,
+"Aperia Mall, 12, Kallang Avenue, Kallang Bahru, Crawford, Kallang, Central Region, Singapore, 339511, Singapore"
+],
+"Marina Bay Link Mall": [
+1.2812488,
+103.8530087,
+"UOB, 8A, Marina Boulevard, Central Subzone, Civic District, Downtown Core, Central Region, Singapore, 018984, Singapore"
+],
+"OUE Downtown": [
+1.2772792,
+103.8486231,
+"Boulder Movement, 6A, Shenton Way, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068815, Singapore"
+],
+"City Gate": [
+1.3023067,
+103.8623396,
+"City Gate Shoppes, 371, Beach Road, Crawford, Kallang, Central Region, Singapore, 199597, Singapore"
+],
+"Midview City": [
+1.3588286,
+103.834299,
+"Midview City, 18, Sin Ming Lane, Upper Thomson, Sin Ming, Bishan, Central Region, Singapore, 573960, Singapore"
+],
+"Djitsun Mall": [
+1.3728336,
+103.8476584,
+"Djitsun Mall, 5, Ang Mo Kio Central 2, Ang Mo Kio Town Centre, Thomson, Ang Mo Kio, North-east Region, Singapore, 569663, Singapore"
+],
+"Upper Peirce Reservoir Park": [
+1.3727564,
+103.8124657,
+"Upper Peirce Reservoir Park, Central Water Catchment, North Region, Singapore"
+],
+"Kallang Wave Mall": [
+1.3027842,
+103.8734095,
+"Climb Central, 1, Stadium Place, Tanjong Rhu, Kallang, Central Region, Singapore, 397628, Singapore"
+],
+"Downtown East": [
+1.378094,
+103.9544137,
+"Wild Wild Wet, 1, Pasir Ris Close, Pasir Ris Park, Pasir Ris, East Region, Singapore, 519599, Singapore"
+],
+"Paya Lebar Square": [
+1.319072,
+103.892618,
+"UOB, 60, Paya Lebar Road, Geylang East, Geylang, Central Region, Singapore, 409051, Singapore"
+],
+"IKEA Tampines": [
+1.3741705,
+103.9323991,
+"IKEA, 60, Tampines North Drive 2, Tampines North, Tampines, East Region, Singapore, 528764, Singapore"
+],
+"COURTS Megastore Tampines": [
+1.3737108,
+103.9338497,
+"Courts Megastore, 50, Tampines North Drive 2, Tampines North, Tampines, East Region, Singapore, 528766, Singapore"
+],
+"Giant Hypermarket Tampines": [
+1.3724048,
+103.9322528,
+"Guardian, 21, Tampines North Drive 2, Tampines North, Tampines, East Region, Singapore, 528765, Singapore"
+],
+"ITE College East": [
+1.333724,
+103.953728,
+"ITE College East Admin Blk, 10, Simei Avenue, Simei, Changi Business Park, Tampines, East Region, Singapore, 486047, Singapore"
+],
+"BreadTalk IHQ": [
+1.3343667,
+103.889365,
+"Subway, 30, Tai Seng Street, Tai Seng, Hougang, North-east Region, Singapore, 534013, Singapore"
+],
+"Hotel Indigo Katong": [
+1.3047037,
+103.9048008,
+"Katong Square, 86, East Coast Road, Marine Parade, Central Region, Singapore, 428788, Singapore"
+],
+"Biopolis": [
+1.3040466,
+103.791949,
+"Biopolis Way, One North, Biopolis, Queenstown, Central Region, Singapore, 138668, Singapore"
+],
+"IKEA Alexandra": [
+1.2878999,
+103.806038,
+"IKEA, 317, Alexandra Road, Alexandra Hill, Alexandra, Bukit Merah, Central Region, Singapore, 159965, Singapore"
+],
+"IMM": [
+1.334611,
+103.7467494,
+"IMM, 2, Jurong East Street 21, Toh Guan, Jurong East, West Region, Singapore, 609601, Singapore"
+],
+"NEWest Mall": [
+1.3154598,
+103.7577525,
+"West Coast Drive, West Coast, Clementi, West Region, Singapore, 127997, Singapore"
+],
+"Greenridge Shopping Centre": [
+1.3853336,
+103.7661744,
+"Greenridge Shopping Centre, 524A, Jelapang Road, Saujana, Bukit Panjang, West Region, Singapore, 671524, Singapore"
+],
+"Singapore Mint Coin Gallery": [
+1.3255072,
+103.7396455,
+"The Singapore Mint, 20, Teban Gardens Crescent, Teban Gardens, Jurong East, West Region, Singapore, 608928, Singapore"
+],
+"Memories at Old Ford Factory": [
+1.3527335,
+103.7688672,
+"Surviving the Japanese Occupation: War and its Legacies, 351, Upper Bukit Timah Road, Hillview, Bukit Batok, West Region, Singapore, 588192, Singapore"
+],
+"Alexandra Retail Centre": [
+1.2737072,
+103.8012803,
+"mTower, 460, Alexandra Road, Pasir Panjang 2, Queenstown, Central Region, Singapore, 119963, Singapore"
+],
+"Gillman Barracks": [
+1.2783203,
+103.8043428,
+"Gillman Barracks, 9, Lock Road, Telok Blangah Drive, Alexandra, Bukit Merah, Central Region, Singapore, 108937, Singapore"
+],
+"Telok Blangah Hill Park (Alkaff Mansion)": [
+1.2788927,
+103.813222,
+"The Alkaff Mansion, 10, Telok Blangah Green, Telok Blangah Drive, Telok Blangah, Bukit Merah, Central Region, Singapore, 109178, Singapore"
+],
+"Kent Ridge Park Carpark C (Bukit Chandu)": [
+1.2794721,
+103.7940834,
+"Reflections at Bukit Chandu, 31K, Pepys Road, Kent Ridge, Queenstown, Central Region, Singapore, 118458, Singapore"
+],
+"Labrador Nature Reserve Carpark B": [
+1.2704542,
+103.8017001,
+"Labrador Villa Road, Maritime Square, Berlayar, Bukit Merah, Central Region, Singapore, 119475, Singapore"
+],
+"Mount Faber Park": [
+1.271009,
+103.8249157,
+"Mount Faber Road, Maritime Square, HarbourFront, Bukit Merah, Central Region, Singapore, 099200, Singapore"
+],
+"888 Plaza": [
+1.4377962,
+103.7952803,
+"UOB, 888, Woodlands Drive 50, Midview, Admiralty, Woodlands, North Region, Singapore, 730888, Singapore"
+],
+"Sungei Buloh Wetland Reserve": [
+1.4431447,
+103.7290357,
+"Neo Tiew Crescent, Lim Chu Kang, North Region, Singapore, 719866, Singapore"
+],
+"Hay Dairies Goat Farm": [
+1.4431447,
+103.7290357,
+"Neo Tiew Crescent, Lim Chu Kang, North Region, Singapore, 719866, Singapore"
+],
+"Sin Ming AutoCity": [
+1.3591194,
+103.8391955,
+"Sin Ming AutoCity, Sin Ming Road, Upper Thomson, Sin Ming, Bishan, Central Region, Singapore, 573908, Singapore"
+],
+"Delta Hockey Pitch": [
+1.289699,
+103.8206996,
+"Delta Hockey Pitch, Tiong Bahru Road, Henderson Hill, Telok Blangah, Bukit Merah, Central Region, Singapore, 151104, Singapore"
+],
+"35-43 Kranji Way": [
+1.4386231,
+103.7399677,
+"Kranji Way, Reservoir View, Sungei Kadut, North Region, Singapore, 739431, Singapore"
+],
+"YS-One": [
+1.4388751,
+103.8412317,
+"YS-One, 1, Yishun Street 23, Northland, Yishun, North Region, Singapore, 768441, Singapore"
+],
+"JTC Food Hub @ Senoko": [
+1.4606591,
+103.7985255,
+"JTC Food Hub @ Senoko, 15, Senoko Drive, Senoko North, Senoko, Sembawang, North Region, Singapore, 758202, Singapore"
+],
+"Woodlands North Coast": [
+1.4494669,
+103.7821272,
+"Woodlands North Coast, Woodlands, North Region, Singapore, 730918, Singapore"
+],
+"Changi Point Boardwalk": [
+1.3921591,
+103.9854273,
+"Creek Wall Boardwalk, Changi, Changi Village, East Region, Singapore, 508502, Singapore"
+],
+"NEWater Visitor Centre": null,
+"20 & 28 Ayer Rajah Crescent": [
+1.2931284,
+103.7898721,
+"Ayer Rajah Crescent, One North, one-north, Queenstown, Central Region, Singapore, 139956, Singapore"
+],
+"TradeHub 21": [
+1.3282104,
+103.7531332,
+"Tradehub 21, Clementi, West Region, Singapore"
+],
+"Sime Darby Centre": [
+1.2886179,
+103.8065027,
+"Sime Darby Business Centre, Alexandra Road, Alexandra Hill, Alexandra, Bukit Merah, Central Region, Singapore, 159954, Singapore"
+],
+"Pixel Building": [
+1.301027,
+103.7896787,
+"PIXEL, 10, Central Exchange Green, One North, Fusionopolis, Queenstown, Central Region, Singapore, 138649, Singapore"
+],
+"Tuas Vista": null,
+"Heartbeat @ Bedok": [
+1.3268941,
+103.9320517,
+"Heartbeat@Bedok, Bedok, East Region, Singapore, 469662, Singapore"
+],
+"Kallang Leisure Park": [
+1.3022347,
+103.8765544,
+"Leisure Park Kallang, Stadium Walk, Tanjong Rhu, Kallang, Central Region, Singapore, 397694, Singapore"
+],
+"Mustafa Centre": [
+1.3101174,
+103.8553229,
+"Mustafa Centre, Syed Alwi Road, Lavender, Little India, Kallang, Central Region, Singapore, 207695, Singapore"
+],
+"Jelita Cold Storage": [
+1.3174854,
+103.7858609,
+"Jelita Shopping Centre, 293, Holland Road, Ulu Pandan, Bukit Timah, Central Region, Singapore, 278628, Singapore"
+],
+"Decathlon Bedok": [
+1.3229905,
+103.9221843,
+"Decathlon, 750A, Chai Chee Road, Kembangan, Chai Chee, Bedok, East Region, Singapore, 469001, Singapore"
+],
+"Kaki Bukit Autohub": [
+1.337215,
+103.9006534,
+"Kaki Bukit Autohub, Kaki Bukit Industrial Terrace, Kaki Bukit, Bedok, East Region, Singapore, 416161, Singapore"
+],
+"Downtown Gallery": [
+1.2770527,
+103.8484578,
+"Downtown Gallery, 6A, Shenton Way, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068815, Singapore"
+],
+"Zhongshan Mall": [
+1.3266546,
+103.846438,
+"Zhongshan Mall, Balestier Road, Balestier, Whampoa, Novena, Central Region, Singapore, 320104, Singapore"
+],
+"Changi Beach Park (Carparks 1-6)": [
+1.3911999,
+103.9915419,
+"Changi Beach Park, Changi Village, East Region, Singapore, 498991, Singapore"
+],
+"Jurong Lake Gardens": [
+1.3345561,
+103.7272711,
+"Jurong Lake Gardens, Singapore"
+],
+"Pasir Ris Park (Carparks D and F)": [
+1.3790773,
+103.9504783,
+"Pasir Ris Park, East Region, Singapore"
+],
+"Bollywood Veggies": [
+1.418503,
+103.7169927,
+"Bollywood Veggies, Lim Chu Kang, North Region, Singapore, 719026, Singapore"
+],
+"Cairnhill Arts Centre": [
+1.3085135,
+103.8375085,
+"Cairnhill Arts Centre, Cairnhill Rise, Cairnhill, Newton, Central Region, Singapore, 229789, Singapore"
+],
+"Berjaya Hotel": [
+1.2787715,
+103.8431883,
+"83, Duxton Road, Chinatown, Tanjong Pagar, Outram, Central Region, Singapore, 089540, Singapore"
+]
+}
