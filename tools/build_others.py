@@ -14,10 +14,15 @@ central = lambda la, lo: 1.270 < la < 1.310 and 103.830 < lo < 103.865
 
 # Places whose OneMotoring entry has no rate: first web result with a rate, or dropped when it has no carpark of its own.
 WEB_RATES = {'Haw Par Villa': '7.30am-10.30pm: $5.00 per entry (motorist.sg)'}
+# Same meaning as the listed text, rewritten so rates.js can read it.
+REWRITE = {'IMM Building': {'wk1': '$1.20 for 1st 2 hr (1st hr free, 2nd hr $1.20, first entry only); $0.40 for sub. 15min', 'wk2': '-',
+                            'sat': '$1.20 for 1st hr (first entry only); $0.40 for sub. 15min', 'sun': 'Same as Saturday'}}
 NO_OWN_CARPARK = {"Children's Museum Singapore (formerly Singapore Philatelic Museum)", 'Chinatown Heritage Centre', 'The Arts House (Park at New Parliament House)'}
 for r in malls:
     if r['carpark'] in WEB_RATES:
         r.update(wk1=WEB_RATES[r['carpark']], wk2='-', sat='Same as weekdays', sun='Same as weekdays')
+for r in malls:
+    r.update(REWRITE.get(r['carpark'], {}))
 malls = [r for r in malls if r['carpark'] not in NO_OWN_CARPARK]
 out, seen = [], set()
 for r in malls:

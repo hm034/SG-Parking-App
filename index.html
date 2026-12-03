@@ -112,14 +112,14 @@ footer p{margin:6px 0}
 </main>
 <footer class="wrap">
   <p>Live lots: HDB carpark availability via data.gov.sg, updated about every minute. Malls, hotels, attractions and URA carparks show rates only, with no live lot count.</p>
-  <p>Mall, hotel and attraction rates: LTA's Carpark Rates list on data.gov.sg. The cost uses the daytime rate for your arrival day; evening flat rates are not worked in, so mall costs are rough. The rate text is shown so you can check. Mall locations come from OpenStreetMap and a few may be off.</p>
+  <p>Mall, hotel, office and attraction rates: LTA OneMotoring Parking Rates (updated April 2026); Haw Par Villa from motorist.sg. The cost follows each listed time band (day rate, evening per-entry and so on) across your stay, but rate wording varies, so treat it as an estimate. The rate text is shown so you can check. Mall locations come from OpenStreetMap and a few may be off.</p>
   <p>URA carparks: data.gov.sg URA parking places. URA charges $0.60 or $1.20 per half hour depending on the carpark; the app assumes $1.20 in the city centre, with the same caps as HDB.</p>
   <p>HDB costs are estimates from HDB's published car rates: $0.60 per 30 min, $1.20 per 30 min in Central Area carparks (Mon to Sat, 7am to 5pm), first 15 min free, night capped at $5, day capped at $12 ($20 Central), free on Sundays where the carpark offers it. Public holidays are not accounted for. Check the signboard.</p>
   <p>Place search © OpenStreetMap contributors.</p>
 </footer>
 <script type="module">
 import { estCost, CENTRAL } from './cost.js';
-import { parseRule, ruleCost, dayText } from './rates.js';
+import { dayText, estimateRates } from './rates.js';
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
@@ -176,7 +176,7 @@ function candidates() {
     if (c.st === 'NO') notes.push('Season parking only');
     else if (c.st !== 'WHOLE DAY' && (start.getHours() * 60 + start.getMinutes() < 420 || endM > (c.st === '7AM-7PM' ? 19 * 60 : 22 * 60 + 30))) notes.push(`Short-term ${c.st.toLowerCase()} only`);
     const today = c.k === 'mall' ? dayText(c.rates, start) : null;
-    const cost = c.k === 'mall' ? ruleCost(parseRule(today), min) : estCost(c, start, min);
+    const cost = c.k === 'mall' ? estimateRates(c.rates, start, min) : estCost(c, start, min);
     return { ...c, today, cost, avail: l ? l.avail : null, total: l ? l.total : null, notes };
   });
   const maxD = Math.max(...pool.map(c => c.dist), 0.1), maxC = Math.max(...pool.map(c => c.cost ?? 0), 0.01);
