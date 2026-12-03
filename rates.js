@@ -14,6 +14,8 @@ export function parseRule(text) {
     .replace(/(\$\d+(?:\.\d+)?) every (?=\d)/g, '$1 per ').replace(/per every/g, 'per')
     .replace(/Free (?:for )?1st hr\*?|1st hr:? Free/gi, '$$0 for 1st hr').replace(/(\$\d+(?:\.\d+)?) for (½ hr)/g, '$1 per $2');
   if (/^\W*(daily )?free\b|^[^$]*:\s*free\b/i.test(t)) return { entry: 0 };
+  const firstEntry = t.match(/^[^$]*\$(\d+(?:\.\d+)?) per entry/i);  // the first band listed is the one for the arrival time
+  if (firstEntry) return { entry: +firstEntry[1] };
   const cap = +(t.match(/(?:Max|capped at):?\s*\$(\d+(?:\.\d+)?)/i)?.[1] || Infinity);
   let m = t.match(new RegExp(String.raw`\$(\d+(?:\.\d+)?) for (?:the )?1st ${U}.*?\$(\d+(?:\.\d+)?) (?:for|per) (?:every |each )?sub\. ${U}`, 'i'));
   if (m) return { first: +m[1], firstMin: unit(m[2]), next: +m[3], nextMin: unit(m[4]), cap };

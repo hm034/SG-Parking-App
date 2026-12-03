@@ -42,3 +42,5 @@ assert.equal(c('7.00am -10.00pm: 1st hr at $1.60; $0.80 every sub. 30min or part
 assert.equal(c('6.00am-5.00pm: $2.44 per hr; $1.22 per sub. ½ hr', 90), 3.66);
 assert.equal(c('7.00am-5.00pm: $2.45 per 30 min block', 60), 4.9);
 console.log('web-gap ok');
+assert.equal(c('Monday to Thursday 5.00pm-11.59pm: $3.05 per entry; 12.00am-7.59am $1.09 per hr or part thereof', 120), 3.05);
+console.log('entry-first ok');
