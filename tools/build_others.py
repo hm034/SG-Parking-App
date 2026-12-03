@@ -12,6 +12,13 @@ inside_sg = lambda la, lo: 1.15 < la < 1.48 and 103.6 < lo < 104.1
 # shortcut: city centre approximated by a box around the CBD/Orchard/Bugis, swap for URA's Central Area polygon if precision matters
 central = lambda la, lo: 1.270 < la < 1.310 and 103.830 < lo < 103.865
 
+# Places whose OneMotoring entry has no rate: first web result with a rate, or dropped when it has no carpark of its own.
+WEB_RATES = {'Haw Par Villa': '7.30am-10.30pm: $5.00 per entry (motorist.sg)'}
+NO_OWN_CARPARK = {"Children's Museum Singapore (formerly Singapore Philatelic Museum)", 'Chinatown Heritage Centre', 'The Arts House (Park at New Parliament House)'}
+for r in malls:
+    if r['carpark'] in WEB_RATES:
+        r.update(wk1=WEB_RATES[r['carpark']], wk2='-', sat='Same as weekdays', sun='Same as weekdays')
+malls = [r for r in malls if r['carpark'] not in NO_OWN_CARPARK]
 out, seen = [], set()
 for r in malls:
     g = geo.get(r['carpark'])

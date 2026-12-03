@@ -5,6 +5,8 @@ const U = String.raw`((?:\d+(?:\.\d+)?\s*)?(?:½\s*)?(?:hrs?|mins?))`;
 
 export function parseRule(text) {
   const t = text.replace(/\s+/g, ' ').replace(/S\$/g, '$').replace(/(\d+)¢/g, (_, c) => '$' + (c / 100).toFixed(2))
+    .replace(/ ?\(with [^)]*\)/g, '').replace(/minutes/gi, 'min').replace(/30 ?min block/gi, '30 min').replace(/for every (?=\d)/g, 'per ')
+    .replace(/(?:For )?1st (?:hr|hour)(?: or part thereof)? (?:@|at)? ?(\$\d+(?:\.\d+)?)/gi, '$1 for 1st hr').replace(/(\$\d+(?:\.\d+)?) per hr; (\$\d+(?:\.\d+)?) per sub\./g, '$1 for 1st hr; $2 for sub.')
     .replace(/for for/g, 'for').replace(/(\d)\s*(min|hr|hour)/g, '$1 $2').replace(/\bhours?\b/gi, 'hr').replace(/half hourly/gi, 'per ½ hr')
     .replace(/(?:the )?first (?:1 )?hr|1st 1 hr/gi, '1st hr').replace(/(\$\d+(?:\.\d+)?) (?:per )?1st hr/g, '$1 for 1st hr')
     .replace(/\b(?:next )?sub(?:\.?sequent|\b\.?)\s*/gi, 'sub. ').replace(/(\$\d+(?:\.\d+)?) (?:every )?sub\./g, '$1 for sub.')
