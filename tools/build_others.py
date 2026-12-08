@@ -8,6 +8,12 @@ import json, re, sys
 malls = json.load(open(sys.argv[1]))
 geo = json.load(open(sys.argv[2]))
 ura = json.load(open(sys.argv[3]))['features']
+import os
+here = os.path.dirname(os.path.abspath(__file__))
+# Carparks missing from OneMotoring, with rates from the first web source found (tools/web_rates.json, e.g. safra.sg).
+for r in json.load(open(os.path.join(here, 'web_rates.json'))):
+    malls.append(r)
+    geo[r['carpark']] = [r['lat'], r['lng']]
 inside_sg = lambda la, lo: 1.15 < la < 1.48 and 103.6 < lo < 104.1
 # shortcut: city centre approximated by a box around the CBD/Orchard/Bugis, swap for URA's Central Area polygon if precision matters
 central = lambda la, lo: 1.270 < la < 1.310 and 103.830 < lo < 103.865
@@ -43,8 +49,7 @@ for f in ura:
                 'type': 'URA carpark', 'lotsTotal': p['NO_CAR'], 'central': central(la, lo)})
 # Free parking from web guides (tools/free_places.json, located into tools/free_geo.json by geocode_free.py).
 # A free spot that is a mall we already list becomes a note on that mall; others are their own "free" entries.
-import math, os
-here = os.path.dirname(os.path.abspath(__file__))
+import math
 free = json.load(open(os.path.join(here, 'free_places.json')))
 fgeo = json.load(open(os.path.join(here, 'free_geo.json')))
 dist = lambda a, b: math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111)
@@ -61,5 +66,22 @@ for f in free:
     all_day = bool(re.search(r'daily,? (24 hours|all day)', f['free'], re.I)) and not re.search(r'spend|purchase|member|visitor', f['free'], re.I)
     out.append({'k': 'free', 'no': 'F%d' % len(out), 'addr': f['name'], 'lat': round(g[0], 6), 'lng': round(g[1], 6),
                 'type': 'Free parking', 'free': f['free'], 'src': f['src'], 'allDay': all_day})
+# Every other carpark on OpenStreetMap (tools/osm_carparks.json from osm_carparks.py), skipping ones we already list.
+hdb = json.load(open(os.path.join(here, '..', 'carparks.json')))
+cell = lambda la, lo: (round(la * 300), round(lo * 300))  # ~370 m buckets for the near-duplicate check
+grid = {}
+for la, lo in [(r[2], r[3]) for r in hdb] + [(o['lat'], o['lng']) for o in out]:
+    grid.setdefault(cell(la, lo), []).append((la, lo))
+def known(la, lo, r=0.07):
+    i, j = cell(la, lo)
+    return any(dist(p, (la, lo)) < r for di in (-1, 0, 1) for dj in (-1, 0, 1) for p in grid.get((i + di, j + dj), []))
+for o in json.load(open(os.path.join(here, 'osm_carparks.json'))):
+    if o.get('access') in ('private', 'no') or not inside_sg(o['lat'], o['lng']) or known(o['lat'], o['lng']):
+        continue
+    street = o.get('parking') in ('street_side', 'lane', 'on_kerb')
+    name = o['name'] or (f"{'Roadside parking' if street else 'Carpark'}{', ' + o['place'] if o['place'] else ''}{', ' + o['road'] if o['road'] else ''}" if o['place'] or o['road'] else f"Carpark, {o['area'] or 'unnamed'}")
+    out.append({'k': 'osm', 'no': 'O' + o['id'], 'addr': name, 'lat': round(o['lat'], 6), 'lng': round(o['lng'], 6), 'type': 'OpenStreetMap',
+                **{k: o[k] for k in ('fee', 'charge', 'capacity') if k in o}})
+    grid.setdefault(cell(o['lat'], o['lng']), []).append((o['lat'], o['lng']))
 json.dump(out, sys.stdout, separators=(',', ':'))
-print(f"{sum(o['k'] == 'mall' for o in out)} malls ({sum('freeNote' in o for o in out)} with free periods), {sum(o['k'] == 'ura' for o in out)} URA, {sum(o['k'] == 'free' for o in out)} free spots", file=sys.stderr)
+print(f"{sum(o['k'] == 'mall' for o in out)} malls ({sum('freeNote' in o for o in out)} with free periods), {sum(o['k'] == 'ura' for o in out)} URA, {sum(o['k'] == 'free' for o in out)} free spots, {sum(o['k'] == 'osm' for o in out)} OpenStreetMap", file=sys.stderr)

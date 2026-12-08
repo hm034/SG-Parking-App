@@ -137,8 +137,9 @@ footer p{margin:6px 0}
 </main>
 <footer class="wrap">
   <p>Live lots: HDB carpark availability via data.gov.sg, updated about every minute. Malls, hotels, attractions and URA carparks show rates only, with no live lot count.</p>
-  <p>Mall, hotel, office and attraction rates: LTA OneMotoring Parking Rates (updated April 2026); Haw Par Villa from motorist.sg. The cost follows each listed time band (day rate, evening per-entry and so on) across your stay, but rate wording varies, so treat it as an estimate. The rate text is shown so you can check. Mall locations come from OpenStreetMap and a few may be off.</p>
+  <p>Mall, hotel, office and attraction rates: LTA OneMotoring Parking Rates (updated April 2026); Haw Par Villa from motorist.sg; SAFRA clubs from safra.sg (public rates from 1 June 2026). The cost follows each listed time band (day rate, evening per-entry and so on) across your stay, but rate wording varies, so treat it as an estimate. The rate text is shown so you can check. Mall locations come from OpenStreetMap and a few may be off.</p>
   <p>URA carparks: data.gov.sg URA parking places. URA charges $0.60 or $1.20 per half hour depending on the carpark; the app assumes $1.20 in the city centre, with the same caps as HDB.</p>
+  <p>Other carparks: every carpark mapped on OpenStreetMap that is not listed above. Most have no published rate, so tap "Look up rates" to search the web for it.</p>
   <p>HDB costs are estimates from HDB's published car rates: $0.60 per 30 min, $1.20 per 30 min in Central Area carparks (Mon to Sat, 7am to 5pm), first 15 min free, night capped at $5, day capped at $12 ($20 Central), free on Sundays where the carpark offers it. Public holidays are not accounted for. Check the signboard.</p>
   <p>Free parking: places listed in thesmartlocal.com (Nov 2026) and motorist.sg (May 2024) free-parking guides, plus HDB free Sunday parking. Many have conditions such as a minimum spend; check the sign before you rely on it. Roadside parking in landed estates is usually free where there are no yellow lines or signs, but there is no official list of those streets.</p>
   <p>Place search and suggestions © OpenStreetMap contributors (Nominatim and Photon).</p>
@@ -220,7 +221,7 @@ function candidates() {
     if (c.st === 'NO') notes.push('Season parking only');
     else if (c.st !== 'WHOLE DAY' && (start.getHours() * 60 + start.getMinutes() < 420 || endM > (c.st === '7AM-7PM' ? 19 * 60 : 22 * 60 + 30))) notes.push(`Short-term ${c.st.toLowerCase()} only`);
     const today = c.k === 'mall' ? dayText(c.rates, start) : null;
-    const cost = c.k === 'mall' ? estimateRates(c.rates, start, min) : c.k === 'free' ? (c.allDay || freeAllDayOn(c.free, start) ? 0 : null) : estCost(c, start, min);
+    const cost = c.k === 'mall' ? estimateRates(c.rates, start, min) : c.k === 'free' ? (c.allDay || freeAllDayOn(c.free, start) ? 0 : null) : c.k === 'osm' ? (c.fee === 'no' ? 0 : null) : estCost(c, start, min);
     return { ...c, today, cost, avail: l ? l.avail : null, total: l ? l.total : null, notes };
   });
   const maxD = Math.max(...pool.map(c => c.dist), 0.1), maxC = Math.max(...pool.map(c => c.cost ?? 0), 0.01);
@@ -235,12 +236,15 @@ function candidates() {
 const walk = d => `${d < 1 ? Math.round(d * 1000 / 10) * 10 + ' m' : d.toFixed(1) + ' km'} · ${Math.max(1, Math.round(d * 1000 / 80))} min walk`;
 const money = (n, c) => n == null ? (c?.k === 'free' || c?.freeNote ? 'Free at times' : 'See rates') : n === 0 ? 'Free' : `$${n.toFixed(2)}`;
 const lotCls = c => c.avail == null ? '' : c.avail === 0 ? 'full' : c.avail < 10 ? 'low' : 'ok';
+// No published rate: open a web search for the carpark's rates (first result is usually the operator or motorist.sg)
+const rateSearch = c => `https://www.google.com/search?q=${encodeURIComponent(c.addr + ' Singapore carpark rates')}`;
 const maps = c => `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}&travelmode=driving`;
 
 function flags(c) {
   const f = [];
   if (c.k === 'free') return [`Free: ${c.free}`, `Source: ${c.src}`];
   if (c.k === 'mall') return [...c.notes, c.type, ...(c.freeNote ? [`Free: ${c.freeNote}`] : []), `Rates today: ${c.today}`];
+  if (c.k === 'osm') return [...c.notes, c.fee === 'no' ? 'Marked free on OpenStreetMap' : c.charge ? `Posted rate: ${c.charge}` : 'Rates not listed online', ...(c.capacity ? [`${c.capacity} lots`] : []), 'Check the signboard'];
   if (c.k === 'ura') return [...c.notes, `URA carpark${c.central ? ', city-centre rate assumed' : ''}`, `${c.lotsTotal} car lots`, 'Check the signboard'];
   if (CENTRAL.has(c.no)) f.push('Central Area rate');
   if (c.free !== 'NO') f.push(c.free.includes('1PM') ? 'Free Sun/PH from 1pm' : 'Free Sun/PH 7am–10:30pm');
@@ -268,9 +272,9 @@ function render() {
   const tip = sortKey === 'free' ? `<li class="tip">Roadside: in landed estates you can usually park free along the road where there are no yellow lines or no-parking signs. Don't block driveways, junctions or bus stops.</li>` : '';
   $('#list').innerHTML = tip + (pool.length ? pool.map(c => `<li>
     <span class="nm">${esc(c.addr)}</span><span class="cost ${c.cost === 0 || c.cost == null && (c.k === 'free' || c.freeNote) ? 'free' : ''}">${money(c.cost, c)}</span>
-    <span class="sub">${walk(c.dist)}</span><span class="lt ${lotCls(c)}">${c.avail == null ? (c.k === 'hdb' ? 'No live data' : 'Rates only') : c.avail === 0 ? 'Full' : `${c.avail} / ${c.total} lots`}</span>
+    <span class="sub">${walk(c.dist)}</span><span class="lt ${lotCls(c)}">${c.avail == null ? (c.k === 'hdb' || c.k === 'osm' ? 'No live data' : 'Rates only') : c.avail === 0 ? 'Full' : `${c.avail} / ${c.total} lots`}</span>
     ${c.total ? `<span class="bar"><i style="width:${Math.min(100, 100 * c.avail / c.total)}%;background:var(--${lotCls(c)})"></i></span>` : ''}
-    <span class="flags">${esc(flags(c).join(' · '))} · <a href="${maps(c)}" target="_blank" rel="noopener">Directions</a></span></li>`).join('')
+    <span class="flags">${esc(flags(c).join(' · '))} · <a href="${maps(c)}" target="_blank" rel="noopener">Directions</a>${c.k === 'osm' && c.fee !== 'no' ? ` · <a href="${rateSearch(c)}" target="_blank" rel="noopener">Look up rates</a>` : ''}</span></li>`).join('')
     : `<li class="empty" style="display:block">${sortKey === 'free' ? 'No listed free parking nearby.' : 'No carparks found nearby.'}</li>`);
 }
 
@@ -283,9 +287,9 @@ function localSugs(q) {
   const words = norm(q).split(/\s+/).filter(Boolean);
   if (!words.length) return [];
   const hit = c => { const w = norm(c.addr).split(/\s+/); return words.every(x => w.some(y => y.startsWith(x))); };
-  const rank = { mall: 0, free: 1, ura: 2, hdb: 3 };
-  return carparks.filter(hit).sort((a, b) => rank[a.k] - rank[b.k] || a.addr.length - b.addr.length).slice(0, 5)
-    .map(c => ({ name: c.addr, sub: { mall: 'Mall / building carpark', free: 'Free parking', ura: 'URA carpark', hdb: 'HDB carpark' }[c.k], lat: c.lat, lng: c.lng }));
+  const rank = { mall: 0, free: 1, ura: 2, hdb: 3, osm: 4 };
+  return carparks.filter(hit).sort((a, b) => rank[a.k] - rank[b.k] || a.addr.length - b.addr.length).filter((c, i, a) => a.findIndex(x => x.addr === c.addr) === i).slice(0, 5)
+    .map(c => ({ name: c.addr, sub: { mall: 'Mall / building carpark', free: 'Free parking', ura: 'URA carpark', hdb: 'HDB carpark', osm: 'Carpark' }[c.k], lat: c.lat, lng: c.lng }));
 }
 function showSug() {
   const box = $('#sug');

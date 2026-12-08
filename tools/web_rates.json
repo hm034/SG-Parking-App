@@ -1,0 +1,79 @@
+[
+{
+"carpark": "SAFRA Toa Payoh",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "293 Lorong 6 Toa Payoh, Singapore 319387",
+"lat": 1.3302132,
+"lng": 103.8546816,
+"wk1": "6am-5.59pm: $3.56 for 1st hr; $0.90 for sub. 15 min",
+"wk2": "6pm-5.59am: $6.54 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Choa Chu Kang",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "28 Choa Chu Kang Drive, Singapore 689964",
+"lat": 1.3884807,
+"lng": 103.7470479,
+"wk1": "6am-5.59pm: $1.82 for 1st hr; $0.45 for sub. 15 min",
+"wk2": "6pm-5.59am: $3.03 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Jurong",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "333 Boon Lay Way, Singapore 649848",
+"lat": 1.3351152,
+"lng": 103.7060606,
+"wk1": "6am-5.59pm: $2.12 for 1st hr; $0.53 for sub. 15 min",
+"wk2": "6pm-5.59am: $4.09 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Mount Faber",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "2 Telok Blangah Way, Singapore 098803",
+"lat": 1.2775349,
+"lng": 103.8171771,
+"wk1": "6am-5.59pm: $2.37 for 1st hr; $0.60 for sub. 15 min",
+"wk2": "6pm-5.59am: $4.09 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Punggol",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "9 Sentul Crescent, Singapore 828654",
+"lat": 1.4102707,
+"lng": 103.9061728,
+"wk1": "5am-5.59pm: $2.37 for 1st hr; $0.60 for sub. 15 min",
+"wk2": "6pm-4.59am: $4.09 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Tampines",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "1A Tampines Street 92, Singapore 528882",
+"lat": 1.344776,
+"lng": 103.9420596,
+"wk1": "6am-5.59pm: $2.50 for 1st hr; $0.63 for sub. 15 min",
+"wk2": "6pm-5.59am: $4.50 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+},
+{
+"carpark": "SAFRA Yishun",
+"category": "SAFRA club (public rate, safra.sg, from 1 Jun 2026)",
+"addr": "60 Yishun Avenue 4, Singapore 769027",
+"lat": 1.4240373,
+"lng": 103.84106,
+"wk1": "6am-5.59pm: $2.12 for 1st hr; $0.53 for sub. 15 min",
+"wk2": "6pm-5.59am: $4.09 per entry",
+"sat": "Same as weekdays",
+"sun": "Rate not published (Sun & PH)"
+}
+]
